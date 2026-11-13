@@ -1,0 +1,14 @@
+/weights/
+/base_models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.zip
+__pycache__/
+*.py[cod]
+/.venv/
+/results/
+.env
+.env.*

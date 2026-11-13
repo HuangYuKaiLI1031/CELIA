@@ -1,0 +1,1201 @@
+﻿dataset,task,sample_id,patient_id,slide_id,image_id,split_or_fold,ground_truth
+BMT,classification,BMT::BMT/HSIL (1).JPG,,,BMT::BMT/HSIL (1).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (102).JPG,,,BMT::BMT/HSIL (102).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (103).JPG,,,BMT::BMT/HSIL (103).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (105).JPG,,,BMT::BMT/HSIL (105).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (115).JPG,,,BMT::BMT/HSIL (115).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (116).JPG,,,BMT::BMT/HSIL (116).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (121).JPG,,,BMT::BMT/HSIL (121).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (127).JPG,,,BMT::BMT/HSIL (127).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (135).JPG,,,BMT::BMT/HSIL (135).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (136).JPG,,,BMT::BMT/HSIL (136).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (139).JPG,,,BMT::BMT/HSIL (139).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (140).JPG,,,BMT::BMT/HSIL (140).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (141).JPG,,,BMT::BMT/HSIL (141).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (142).JPG,,,BMT::BMT/HSIL (142).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (15).JPG,,,BMT::BMT/HSIL (15).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (160).JPG,,,BMT::BMT/HSIL (160).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (171).JPG,,,BMT::BMT/HSIL (171).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (175).JPG,,,BMT::BMT/HSIL (175).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (176).JPG,,,BMT::BMT/HSIL (176).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (18).JPG,,,BMT::BMT/HSIL (18).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (182).JPG,,,BMT::BMT/HSIL (182).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (198).JPG,,,BMT::BMT/HSIL (198).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (2).JPG,,,BMT::BMT/HSIL (2).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (20).JPG,,,BMT::BMT/HSIL (20).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (200).JPG,,,BMT::BMT/HSIL (200).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (21).JPG,,,BMT::BMT/HSIL (21).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (23).jpg,,,BMT::BMT/HSIL (23).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (26).jpg,,,BMT::BMT/HSIL (26).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (31).jpg,,,BMT::BMT/HSIL (31).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (51).jpg,,,BMT::BMT/HSIL (51).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (53).jpg,,,BMT::BMT/HSIL (53).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (56).jpg,,,BMT::BMT/HSIL (56).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (60).jpg,,,BMT::BMT/HSIL (60).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (65).jpg,,,BMT::BMT/HSIL (65).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (8).JPG,,,BMT::BMT/HSIL (8).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (82).JPG,,,BMT::BMT/HSIL (82).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (97).JPG,,,BMT::BMT/HSIL (97).JPG,train,HSIL
+BMT,classification,BMT::BMT/LSIL (101).jpg,,,BMT::BMT/LSIL (101).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (110).JPG,,,BMT::BMT/LSIL (110).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (112).JPG,,,BMT::BMT/LSIL (112).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (116).JPG,,,BMT::BMT/LSIL (116).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (117).JPG,,,BMT::BMT/LSIL (117).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (127).JPG,,,BMT::BMT/LSIL (127).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (128).JPG,,,BMT::BMT/LSIL (128).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (131).JPG,,,BMT::BMT/LSIL (131).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (134).JPG,,,BMT::BMT/LSIL (134).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (135).JPG,,,BMT::BMT/LSIL (135).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (136).JPG,,,BMT::BMT/LSIL (136).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (137).JPG,,,BMT::BMT/LSIL (137).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (140).JPG,,,BMT::BMT/LSIL (140).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (145).JPG,,,BMT::BMT/LSIL (145).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (152).JPG,,,BMT::BMT/LSIL (152).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (153).JPG,,,BMT::BMT/LSIL (153).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (158).JPG,,,BMT::BMT/LSIL (158).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (160).JPG,,,BMT::BMT/LSIL (160).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (161).JPG,,,BMT::BMT/LSIL (161).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (163).JPG,,,BMT::BMT/LSIL (163).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (180).jpg,,,BMT::BMT/LSIL (180).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (186).JPG,,,BMT::BMT/LSIL (186).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (190).jpg,,,BMT::BMT/LSIL (190).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (195).jpg,,,BMT::BMT/LSIL (195).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (22).jpg,,,BMT::BMT/LSIL (22).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (27).jpg,,,BMT::BMT/LSIL (27).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (3).jpg,,,BMT::BMT/LSIL (3).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (32).jpg,,,BMT::BMT/LSIL (32).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (42).jpg,,,BMT::BMT/LSIL (42).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (82).jpg,,,BMT::BMT/LSIL (82).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (87).jpg,,,BMT::BMT/LSIL (87).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (90).jpg,,,BMT::BMT/LSIL (90).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (98).jpg,,,BMT::BMT/LSIL (98).jpg,train,LSIL
+BMT,classification,BMT::BMT/NIL (100).JPG,,,BMT::BMT/NIL (100).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (103).JPG,,,BMT::BMT/NIL (103).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (107).JPG,,,BMT::BMT/NIL (107).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (112).JPG,,,BMT::BMT/NIL (112).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (121).JPG,,,BMT::BMT/NIL (121).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (124).JPG,,,BMT::BMT/NIL (124).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (140).JPG,,,BMT::BMT/NIL (140).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (143).JPG,,,BMT::BMT/NIL (143).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (144).JPG,,,BMT::BMT/NIL (144).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (151).JPG,,,BMT::BMT/NIL (151).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (159).JPG,,,BMT::BMT/NIL (159).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (16).jpg,,,BMT::BMT/NIL (16).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (182).jpg,,,BMT::BMT/NIL (182).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (185).jpg,,,BMT::BMT/NIL (185).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (189).jpg,,,BMT::BMT/NIL (189).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (194).jpg,,,BMT::BMT/NIL (194).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (21).jpg,,,BMT::BMT/NIL (21).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (63).JPG,,,BMT::BMT/NIL (63).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (64).JPG,,,BMT::BMT/NIL (64).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (74).JPG,,,BMT::BMT/NIL (74).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (76).JPG,,,BMT::BMT/NIL (76).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (79).JPG,,,BMT::BMT/NIL (79).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (88).JPG,,,BMT::BMT/NIL (88).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (9).jpg,,,BMT::BMT/NIL (9).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (92).JPG,,,BMT::BMT/NIL (92).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (98).JPG,,,BMT::BMT/NIL (98).JPG,val,NIL
+BMT,classification,BMT::BMT/HSIL (10).JPG,,,BMT::BMT/HSIL (10).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (100).JPG,,,BMT::BMT/HSIL (100).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (101).JPG,,,BMT::BMT/HSIL (101).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (106).JPG,,,BMT::BMT/HSIL (106).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (107).JPG,,,BMT::BMT/HSIL (107).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (108).JPG,,,BMT::BMT/HSIL (108).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (109).JPG,,,BMT::BMT/HSIL (109).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (11).JPG,,,BMT::BMT/HSIL (11).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (110).JPG,,,BMT::BMT/HSIL (110).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (111).JPG,,,BMT::BMT/HSIL (111).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (112).JPG,,,BMT::BMT/HSIL (112).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (113).JPG,,,BMT::BMT/HSIL (113).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (114).JPG,,,BMT::BMT/HSIL (114).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (117).JPG,,,BMT::BMT/HSIL (117).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (119).JPG,,,BMT::BMT/HSIL (119).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (12).JPG,,,BMT::BMT/HSIL (12).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (120).JPG,,,BMT::BMT/HSIL (120).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (122).JPG,,,BMT::BMT/HSIL (122).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (123).JPG,,,BMT::BMT/HSIL (123).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (124).JPG,,,BMT::BMT/HSIL (124).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (126).JPG,,,BMT::BMT/HSIL (126).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (128).JPG,,,BMT::BMT/HSIL (128).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (129).JPG,,,BMT::BMT/HSIL (129).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (13).JPG,,,BMT::BMT/HSIL (13).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (130).JPG,,,BMT::BMT/HSIL (130).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (132).JPG,,,BMT::BMT/HSIL (132).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (133).JPG,,,BMT::BMT/HSIL (133).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (137).JPG,,,BMT::BMT/HSIL (137).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (138).JPG,,,BMT::BMT/HSIL (138).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (14).JPG,,,BMT::BMT/HSIL (14).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (143).JPG,,,BMT::BMT/HSIL (143).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (144).JPG,,,BMT::BMT/HSIL (144).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (145).JPG,,,BMT::BMT/HSIL (145).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (148).JPG,,,BMT::BMT/HSIL (148).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (149).JPG,,,BMT::BMT/HSIL (149).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (150).JPG,,,BMT::BMT/HSIL (150).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (151).JPG,,,BMT::BMT/HSIL (151).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (152).JPG,,,BMT::BMT/HSIL (152).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (153).JPG,,,BMT::BMT/HSIL (153).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (154).JPG,,,BMT::BMT/HSIL (154).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (155).JPG,,,BMT::BMT/HSIL (155).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (156).JPG,,,BMT::BMT/HSIL (156).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (157).JPG,,,BMT::BMT/HSIL (157).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (158).JPG,,,BMT::BMT/HSIL (158).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (159).JPG,,,BMT::BMT/HSIL (159).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (16).JPG,,,BMT::BMT/HSIL (16).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (162).JPG,,,BMT::BMT/HSIL (162).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (164).JPG,,,BMT::BMT/HSIL (164).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (166).JPG,,,BMT::BMT/HSIL (166).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (167).JPG,,,BMT::BMT/HSIL (167).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (168).JPG,,,BMT::BMT/HSIL (168).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (169).JPG,,,BMT::BMT/HSIL (169).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (170).JPG,,,BMT::BMT/HSIL (170).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (173).JPG,,,BMT::BMT/HSIL (173).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (174).JPG,,,BMT::BMT/HSIL (174).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (177).JPG,,,BMT::BMT/HSIL (177).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (178).jpg,,,BMT::BMT/HSIL (178).jpg,val,HSIL
+BMT,classification,BMT::BMT/HSIL (179).JPG,,,BMT::BMT/HSIL (179).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (181).JPG,,,BMT::BMT/HSIL (181).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (183).JPG,,,BMT::BMT/HSIL (183).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (184).JPG,,,BMT::BMT/HSIL (184).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (187).JPG,,,BMT::BMT/HSIL (187).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (189).JPG,,,BMT::BMT/HSIL (189).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (191).JPG,,,BMT::BMT/HSIL (191).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (193).JPG,,,BMT::BMT/HSIL (193).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (194).JPG,,,BMT::BMT/HSIL (194).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (195).JPG,,,BMT::BMT/HSIL (195).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (196).JPG,,,BMT::BMT/HSIL (196).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (199).JPG,,,BMT::BMT/HSIL (199).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (22).jpg,,,BMT::BMT/HSIL (22).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (24).jpg,,,BMT::BMT/HSIL (24).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (25).jpg,,,BMT::BMT/HSIL (25).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (27).jpg,,,BMT::BMT/HSIL (27).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (28).jpg,,,BMT::BMT/HSIL (28).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (29).jpg,,,BMT::BMT/HSIL (29).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (3).JPG,,,BMT::BMT/HSIL (3).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (30).jpg,,,BMT::BMT/HSIL (30).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (32).jpg,,,BMT::BMT/HSIL (32).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (33).jpg,,,BMT::BMT/HSIL (33).jpg,val,HSIL
+BMT,classification,BMT::BMT/HSIL (34).jpg,,,BMT::BMT/HSIL (34).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (35).jpg,,,BMT::BMT/HSIL (35).jpg,val,HSIL
+BMT,classification,BMT::BMT/HSIL (36).jpg,,,BMT::BMT/HSIL (36).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (37).jpg,,,BMT::BMT/HSIL (37).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (38).jpg,,,BMT::BMT/HSIL (38).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (4).JPG,,,BMT::BMT/HSIL (4).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (41).jpg,,,BMT::BMT/HSIL (41).jpg,val,HSIL
+BMT,classification,BMT::BMT/HSIL (42).jpg,,,BMT::BMT/HSIL (42).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (43).jpg,,,BMT::BMT/HSIL (43).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (44).jpg,,,BMT::BMT/HSIL (44).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (45).jpg,,,BMT::BMT/HSIL (45).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (46).jpg,,,BMT::BMT/HSIL (46).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (47).jpg,,,BMT::BMT/HSIL (47).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (48).jpg,,,BMT::BMT/HSIL (48).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (49).jpg,,,BMT::BMT/HSIL (49).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (5).JPG,,,BMT::BMT/HSIL (5).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (50).jpg,,,BMT::BMT/HSIL (50).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (54).jpg,,,BMT::BMT/HSIL (54).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (55).jpg,,,BMT::BMT/HSIL (55).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (58).jpg,,,BMT::BMT/HSIL (58).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (6).JPG,,,BMT::BMT/HSIL (6).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (64).jpg,,,BMT::BMT/HSIL (64).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (66).jpg,,,BMT::BMT/HSIL (66).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (68).jpg,,,BMT::BMT/HSIL (68).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (69).jpg,,,BMT::BMT/HSIL (69).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (7).JPG,,,BMT::BMT/HSIL (7).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (71).JPG,,,BMT::BMT/HSIL (71).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (73).JPG,,,BMT::BMT/HSIL (73).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (74).JPG,,,BMT::BMT/HSIL (74).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (75).JPG,,,BMT::BMT/HSIL (75).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (76).JPG,,,BMT::BMT/HSIL (76).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (77).JPG,,,BMT::BMT/HSIL (77).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (78).JPG,,,BMT::BMT/HSIL (78).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (79).JPG,,,BMT::BMT/HSIL (79).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (80).JPG,,,BMT::BMT/HSIL (80).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (81).JPG,,,BMT::BMT/HSIL (81).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (84).JPG,,,BMT::BMT/HSIL (84).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (86).JPG,,,BMT::BMT/HSIL (86).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (87).JPG,,,BMT::BMT/HSIL (87).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (88).JPG,,,BMT::BMT/HSIL (88).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (89).JPG,,,BMT::BMT/HSIL (89).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (9).JPG,,,BMT::BMT/HSIL (9).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (90).JPG,,,BMT::BMT/HSIL (90).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (91).JPG,,,BMT::BMT/HSIL (91).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (92).JPG,,,BMT::BMT/HSIL (92).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (93).JPG,,,BMT::BMT/HSIL (93).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (95).JPG,,,BMT::BMT/HSIL (95).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (96).JPG,,,BMT::BMT/HSIL (96).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (98).JPG,,,BMT::BMT/HSIL (98).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (99).JPG,,,BMT::BMT/HSIL (99).JPG,train,HSIL
+BMT,classification,BMT::BMT/LSIL (1).jpg,,,BMT::BMT/LSIL (1).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (100).jpg,,,BMT::BMT/LSIL (100).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (102).jpg,,,BMT::BMT/LSIL (102).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (103).jpg,,,BMT::BMT/LSIL (103).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (104).jpg,,,BMT::BMT/LSIL (104).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (106).jpg,,,BMT::BMT/LSIL (106).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (107).jpg,,,BMT::BMT/LSIL (107).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (108).jpg,,,BMT::BMT/LSIL (108).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (109).jpg,,,BMT::BMT/LSIL (109).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (11).jpg,,,BMT::BMT/LSIL (11).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (111).JPG,,,BMT::BMT/LSIL (111).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (113).JPG,,,BMT::BMT/LSIL (113).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (114).JPG,,,BMT::BMT/LSIL (114).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (115).JPG,,,BMT::BMT/LSIL (115).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (118).JPG,,,BMT::BMT/LSIL (118).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (119).JPG,,,BMT::BMT/LSIL (119).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (12).jpg,,,BMT::BMT/LSIL (12).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (120).JPG,,,BMT::BMT/LSIL (120).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (121).JPG,,,BMT::BMT/LSIL (121).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (122).JPG,,,BMT::BMT/LSIL (122).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (123).JPG,,,BMT::BMT/LSIL (123).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (124).JPG,,,BMT::BMT/LSIL (124).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (125).JPG,,,BMT::BMT/LSIL (125).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (126).JPG,,,BMT::BMT/LSIL (126).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (129).JPG,,,BMT::BMT/LSIL (129).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (13).jpg,,,BMT::BMT/LSIL (13).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (130).JPG,,,BMT::BMT/LSIL (130).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (132).JPG,,,BMT::BMT/LSIL (132).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (133).JPG,,,BMT::BMT/LSIL (133).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (138).JPG,,,BMT::BMT/LSIL (138).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (139).JPG,,,BMT::BMT/LSIL (139).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (14).jpg,,,BMT::BMT/LSIL (14).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (141).JPG,,,BMT::BMT/LSIL (141).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (142).JPG,,,BMT::BMT/LSIL (142).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (143).JPG,,,BMT::BMT/LSIL (143).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (146).JPG,,,BMT::BMT/LSIL (146).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (147).JPG,,,BMT::BMT/LSIL (147).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (148).JPG,,,BMT::BMT/LSIL (148).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (149).JPG,,,BMT::BMT/LSIL (149).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (15).jpg,,,BMT::BMT/LSIL (15).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (151).JPG,,,BMT::BMT/LSIL (151).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (154).JPG,,,BMT::BMT/LSIL (154).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (157).JPG,,,BMT::BMT/LSIL (157).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (159).JPG,,,BMT::BMT/LSIL (159).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (16).jpg,,,BMT::BMT/LSIL (16).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (162).JPG,,,BMT::BMT/LSIL (162).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (164).JPG,,,BMT::BMT/LSIL (164).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (165).JPG,,,BMT::BMT/LSIL (165).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (166).JPG,,,BMT::BMT/LSIL (166).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (167).JPG,,,BMT::BMT/LSIL (167).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (168).JPG,,,BMT::BMT/LSIL (168).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (169).JPG,,,BMT::BMT/LSIL (169).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (17).jpg,,,BMT::BMT/LSIL (17).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (170).JPG,,,BMT::BMT/LSIL (170).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (171).JPG,,,BMT::BMT/LSIL (171).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (172).JPG,,,BMT::BMT/LSIL (172).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (173).JPG,,,BMT::BMT/LSIL (173).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (174).JPG,,,BMT::BMT/LSIL (174).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (175).JPG,,,BMT::BMT/LSIL (175).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (176).jpg,,,BMT::BMT/LSIL (176).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (177).jpg,,,BMT::BMT/LSIL (177).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (178).jpg,,,BMT::BMT/LSIL (178).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (179).jpg,,,BMT::BMT/LSIL (179).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (18).jpg,,,BMT::BMT/LSIL (18).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (185).JPG,,,BMT::BMT/LSIL (185).JPG,val,LSIL
+BMT,classification,BMT::BMT/LSIL (187).JPG,,,BMT::BMT/LSIL (187).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (188).JPG,,,BMT::BMT/LSIL (188).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (189).JPG,,,BMT::BMT/LSIL (189).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (19).jpg,,,BMT::BMT/LSIL (19).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (191).jpg,,,BMT::BMT/LSIL (191).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (193).jpg,,,BMT::BMT/LSIL (193).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (194).jpg,,,BMT::BMT/LSIL (194).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (196).jpg,,,BMT::BMT/LSIL (196).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (197).jpg,,,BMT::BMT/LSIL (197).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (198).jpg,,,BMT::BMT/LSIL (198).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (199).jpg,,,BMT::BMT/LSIL (199).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (2).jpg,,,BMT::BMT/LSIL (2).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (200).jpg,,,BMT::BMT/LSIL (200).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (21).jpg,,,BMT::BMT/LSIL (21).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (23).jpg,,,BMT::BMT/LSIL (23).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (24).jpg,,,BMT::BMT/LSIL (24).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (25).jpg,,,BMT::BMT/LSIL (25).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (28).jpg,,,BMT::BMT/LSIL (28).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (29).jpg,,,BMT::BMT/LSIL (29).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (30).jpg,,,BMT::BMT/LSIL (30).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (31).jpg,,,BMT::BMT/LSIL (31).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (34).jpg,,,BMT::BMT/LSIL (34).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (35).jpg,,,BMT::BMT/LSIL (35).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (36).jpg,,,BMT::BMT/LSIL (36).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (39).jpg,,,BMT::BMT/LSIL (39).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (4).jpg,,,BMT::BMT/LSIL (4).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (40).jpg,,,BMT::BMT/LSIL (40).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (41).jpg,,,BMT::BMT/LSIL (41).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (43).jpg,,,BMT::BMT/LSIL (43).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (44).jpg,,,BMT::BMT/LSIL (44).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (45).jpg,,,BMT::BMT/LSIL (45).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (46).jpg,,,BMT::BMT/LSIL (46).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (48).jpg,,,BMT::BMT/LSIL (48).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (49).jpg,,,BMT::BMT/LSIL (49).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (5).jpg,,,BMT::BMT/LSIL (5).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (51).jpg,,,BMT::BMT/LSIL (51).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (52).jpg,,,BMT::BMT/LSIL (52).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (53).jpg,,,BMT::BMT/LSIL (53).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (54).jpg,,,BMT::BMT/LSIL (54).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (56).jpg,,,BMT::BMT/LSIL (56).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (59).jpg,,,BMT::BMT/LSIL (59).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (6).jpg,,,BMT::BMT/LSIL (6).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (60).jpg,,,BMT::BMT/LSIL (60).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (61).jpg,,,BMT::BMT/LSIL (61).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (62).jpg,,,BMT::BMT/LSIL (62).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (63).jpg,,,BMT::BMT/LSIL (63).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (64).jpg,,,BMT::BMT/LSIL (64).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (65).jpg,,,BMT::BMT/LSIL (65).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (66).jpg,,,BMT::BMT/LSIL (66).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (67).jpg,,,BMT::BMT/LSIL (67).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (68).jpg,,,BMT::BMT/LSIL (68).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (69).jpg,,,BMT::BMT/LSIL (69).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (70).jpg,,,BMT::BMT/LSIL (70).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (72).jpg,,,BMT::BMT/LSIL (72).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (73).jpg,,,BMT::BMT/LSIL (73).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (74).jpg,,,BMT::BMT/LSIL (74).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (8).jpg,,,BMT::BMT/LSIL (8).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (81).jpg,,,BMT::BMT/LSIL (81).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (83).jpg,,,BMT::BMT/LSIL (83).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (84).jpg,,,BMT::BMT/LSIL (84).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (85).jpg,,,BMT::BMT/LSIL (85).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (86).jpg,,,BMT::BMT/LSIL (86).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (88).jpg,,,BMT::BMT/LSIL (88).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (89).jpg,,,BMT::BMT/LSIL (89).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (9).jpg,,,BMT::BMT/LSIL (9).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (92).JPG,,,BMT::BMT/LSIL (92).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (93).jpg,,,BMT::BMT/LSIL (93).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (95).jpg,,,BMT::BMT/LSIL (95).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (96).jpg,,,BMT::BMT/LSIL (96).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (99).jpg,,,BMT::BMT/LSIL (99).jpg,test,LSIL
+BMT,classification,BMT::BMT/NIL (1).jpg,,,BMT::BMT/NIL (1).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (101).JPG,,,BMT::BMT/NIL (101).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (102).JPG,,,BMT::BMT/NIL (102).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (104).JPG,,,BMT::BMT/NIL (104).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (105).JPG,,,BMT::BMT/NIL (105).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (106).JPG,,,BMT::BMT/NIL (106).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (108).JPG,,,BMT::BMT/NIL (108).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (109).JPG,,,BMT::BMT/NIL (109).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (110).JPG,,,BMT::BMT/NIL (110).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (111).JPG,,,BMT::BMT/NIL (111).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (113).JPG,,,BMT::BMT/NIL (113).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (115).JPG,,,BMT::BMT/NIL (115).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (116).JPG,,,BMT::BMT/NIL (116).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (117).JPG,,,BMT::BMT/NIL (117).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (118).JPG,,,BMT::BMT/NIL (118).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (120).JPG,,,BMT::BMT/NIL (120).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (122).JPG,,,BMT::BMT/NIL (122).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (123).JPG,,,BMT::BMT/NIL (123).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (125).JPG,,,BMT::BMT/NIL (125).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (126).JPG,,,BMT::BMT/NIL (126).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (127).JPG,,,BMT::BMT/NIL (127).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (128).JPG,,,BMT::BMT/NIL (128).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (129).JPG,,,BMT::BMT/NIL (129).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (13).jpg,,,BMT::BMT/NIL (13).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (130).JPG,,,BMT::BMT/NIL (130).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (131).JPG,,,BMT::BMT/NIL (131).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (133).JPG,,,BMT::BMT/NIL (133).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (134).JPG,,,BMT::BMT/NIL (134).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (135).JPG,,,BMT::BMT/NIL (135).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (137).JPG,,,BMT::BMT/NIL (137).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (138).JPG,,,BMT::BMT/NIL (138).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (141).JPG,,,BMT::BMT/NIL (141).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (142).JPG,,,BMT::BMT/NIL (142).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (145).JPG,,,BMT::BMT/NIL (145).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (146).JPG,,,BMT::BMT/NIL (146).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (147).JPG,,,BMT::BMT/NIL (147).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (148).JPG,,,BMT::BMT/NIL (148).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (149).JPG,,,BMT::BMT/NIL (149).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (150).JPG,,,BMT::BMT/NIL (150).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (152).JPG,,,BMT::BMT/NIL (152).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (153).JPG,,,BMT::BMT/NIL (153).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (154).JPG,,,BMT::BMT/NIL (154).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (155).JPG,,,BMT::BMT/NIL (155).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (157).JPG,,,BMT::BMT/NIL (157).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (158).JPG,,,BMT::BMT/NIL (158).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (160).JPG,,,BMT::BMT/NIL (160).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (162).JPG,,,BMT::BMT/NIL (162).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (163).JPG,,,BMT::BMT/NIL (163).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (164).JPG,,,BMT::BMT/NIL (164).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (165).JPG,,,BMT::BMT/NIL (165).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (166).JPG,,,BMT::BMT/NIL (166).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (167).JPG,,,BMT::BMT/NIL (167).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (168).JPG,,,BMT::BMT/NIL (168).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (17).jpg,,,BMT::BMT/NIL (17).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (170).JPG,,,BMT::BMT/NIL (170).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (171).JPG,,,BMT::BMT/NIL (171).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (172).JPG,,,BMT::BMT/NIL (172).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (173).JPG,,,BMT::BMT/NIL (173).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (175).JPG,,,BMT::BMT/NIL (175).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (176).JPG,,,BMT::BMT/NIL (176).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (177).JPG,,,BMT::BMT/NIL (177).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (178).JPG,,,BMT::BMT/NIL (178).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (179).JPG,,,BMT::BMT/NIL (179).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (181).jpg,,,BMT::BMT/NIL (181).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (183).jpg,,,BMT::BMT/NIL (183).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (184).jpg,,,BMT::BMT/NIL (184).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (186).jpg,,,BMT::BMT/NIL (186).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (187).jpg,,,BMT::BMT/NIL (187).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (188).jpg,,,BMT::BMT/NIL (188).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (19).jpg,,,BMT::BMT/NIL (19).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (190).jpg,,,BMT::BMT/NIL (190).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (191).jpg,,,BMT::BMT/NIL (191).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (192).jpg,,,BMT::BMT/NIL (192).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (193).jpg,,,BMT::BMT/NIL (193).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (195).jpg,,,BMT::BMT/NIL (195).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (196).jpg,,,BMT::BMT/NIL (196).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (197).jpg,,,BMT::BMT/NIL (197).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (198).jpg,,,BMT::BMT/NIL (198).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (199).jpg,,,BMT::BMT/NIL (199).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (200).jpg,,,BMT::BMT/NIL (200).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (22).jpg,,,BMT::BMT/NIL (22).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (23).jpg,,,BMT::BMT/NIL (23).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (24).jpg,,,BMT::BMT/NIL (24).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (25).jpg,,,BMT::BMT/NIL (25).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (26).jpg,,,BMT::BMT/NIL (26).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (27).jpg,,,BMT::BMT/NIL (27).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (28).jpg,,,BMT::BMT/NIL (28).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (29).jpg,,,BMT::BMT/NIL (29).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (3).jpg,,,BMT::BMT/NIL (3).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (30).jpg,,,BMT::BMT/NIL (30).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (31).jpg,,,BMT::BMT/NIL (31).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (32).jpg,,,BMT::BMT/NIL (32).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (33).jpg,,,BMT::BMT/NIL (33).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (34).jpg,,,BMT::BMT/NIL (34).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (35).jpg,,,BMT::BMT/NIL (35).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (36).jpg,,,BMT::BMT/NIL (36).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (37).jpg,,,BMT::BMT/NIL (37).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (38).jpg,,,BMT::BMT/NIL (38).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (39).jpg,,,BMT::BMT/NIL (39).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (4).jpg,,,BMT::BMT/NIL (4).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (40).jpg,,,BMT::BMT/NIL (40).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (42).jpg,,,BMT::BMT/NIL (42).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (44).jpg,,,BMT::BMT/NIL (44).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (46).jpg,,,BMT::BMT/NIL (46).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (48).jpg,,,BMT::BMT/NIL (48).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (49).jpg,,,BMT::BMT/NIL (49).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (50).jpg,,,BMT::BMT/NIL (50).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (52).jpg,,,BMT::BMT/NIL (52).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (53).jpg,,,BMT::BMT/NIL (53).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (54).jpg,,,BMT::BMT/NIL (54).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (56).jpg,,,BMT::BMT/NIL (56).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (57).jpg,,,BMT::BMT/NIL (57).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (6).jpg,,,BMT::BMT/NIL (6).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (61).JPG,,,BMT::BMT/NIL (61).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (62).JPG,,,BMT::BMT/NIL (62).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (65).JPG,,,BMT::BMT/NIL (65).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (66).JPG,,,BMT::BMT/NIL (66).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (69).JPG,,,BMT::BMT/NIL (69).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (7).jpg,,,BMT::BMT/NIL (7).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (70).JPG,,,BMT::BMT/NIL (70).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (71).JPG,,,BMT::BMT/NIL (71).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (72).JPG,,,BMT::BMT/NIL (72).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (73).JPG,,,BMT::BMT/NIL (73).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (75).JPG,,,BMT::BMT/NIL (75).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (77).JPG,,,BMT::BMT/NIL (77).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (78).JPG,,,BMT::BMT/NIL (78).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (80).JPG,,,BMT::BMT/NIL (80).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (81).JPG,,,BMT::BMT/NIL (81).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (82).JPG,,,BMT::BMT/NIL (82).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (83).JPG,,,BMT::BMT/NIL (83).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (84).JPG,,,BMT::BMT/NIL (84).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (85).JPG,,,BMT::BMT/NIL (85).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (86).JPG,,,BMT::BMT/NIL (86).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (87).JPG,,,BMT::BMT/NIL (87).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (89).JPG,,,BMT::BMT/NIL (89).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (90).JPG,,,BMT::BMT/NIL (90).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (93).JPG,,,BMT::BMT/NIL (93).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (94).JPG,,,BMT::BMT/NIL (94).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (95).JPG,,,BMT::BMT/NIL (95).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (96).JPG,,,BMT::BMT/NIL (96).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (99).JPG,,,BMT::BMT/NIL (99).JPG,val,NIL
+BMT,classification,BMT::BMT/HSIL (104).JPG,,,BMT::BMT/HSIL (104).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (118).JPG,,,BMT::BMT/HSIL (118).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (125).JPG,,,BMT::BMT/HSIL (125).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (131).JPG,,,BMT::BMT/HSIL (131).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (134).JPG,,,BMT::BMT/HSIL (134).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (146).JPG,,,BMT::BMT/HSIL (146).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (147).JPG,,,BMT::BMT/HSIL (147).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (161).JPG,,,BMT::BMT/HSIL (161).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (163).JPG,,,BMT::BMT/HSIL (163).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (165).JPG,,,BMT::BMT/HSIL (165).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (17).JPG,,,BMT::BMT/HSIL (17).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (172).JPG,,,BMT::BMT/HSIL (172).JPG,val,HSIL
+BMT,classification,BMT::BMT/HSIL (180).JPG,,,BMT::BMT/HSIL (180).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (185).JPG,,,BMT::BMT/HSIL (185).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (186).JPG,,,BMT::BMT/HSIL (186).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (188).JPG,,,BMT::BMT/HSIL (188).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (19).JPG,,,BMT::BMT/HSIL (19).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (190).JPG,,,BMT::BMT/HSIL (190).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (192).JPG,,,BMT::BMT/HSIL (192).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (197).JPG,,,BMT::BMT/HSIL (197).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (39).jpg,,,BMT::BMT/HSIL (39).jpg,val,HSIL
+BMT,classification,BMT::BMT/HSIL (40).jpg,,,BMT::BMT/HSIL (40).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (52).jpg,,,BMT::BMT/HSIL (52).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (57).jpg,,,BMT::BMT/HSIL (57).jpg,test,HSIL
+BMT,classification,BMT::BMT/HSIL (59).jpg,,,BMT::BMT/HSIL (59).jpg,val,HSIL
+BMT,classification,BMT::BMT/HSIL (61).jpg,,,BMT::BMT/HSIL (61).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (62).jpg,,,BMT::BMT/HSIL (62).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (63).jpg,,,BMT::BMT/HSIL (63).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (67).jpg,,,BMT::BMT/HSIL (67).jpg,train,HSIL
+BMT,classification,BMT::BMT/HSIL (70).JPG,,,BMT::BMT/HSIL (70).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (72).JPG,,,BMT::BMT/HSIL (72).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (83).JPG,,,BMT::BMT/HSIL (83).JPG,test,HSIL
+BMT,classification,BMT::BMT/HSIL (85).JPG,,,BMT::BMT/HSIL (85).JPG,train,HSIL
+BMT,classification,BMT::BMT/HSIL (94).JPG,,,BMT::BMT/HSIL (94).JPG,train,HSIL
+BMT,classification,BMT::BMT/LSIL (10).jpg,,,BMT::BMT/LSIL (10).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (105).jpg,,,BMT::BMT/LSIL (105).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (144).JPG,,,BMT::BMT/LSIL (144).JPG,test,LSIL
+BMT,classification,BMT::BMT/LSIL (150).JPG,,,BMT::BMT/LSIL (150).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (155).JPG,,,BMT::BMT/LSIL (155).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (156).JPG,,,BMT::BMT/LSIL (156).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (181).jpg,,,BMT::BMT/LSIL (181).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (182).jpg,,,BMT::BMT/LSIL (182).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (183).jpg,,,BMT::BMT/LSIL (183).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (184).jpg,,,BMT::BMT/LSIL (184).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (192).jpg,,,BMT::BMT/LSIL (192).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (20).jpg,,,BMT::BMT/LSIL (20).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (26).jpg,,,BMT::BMT/LSIL (26).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (33).jpg,,,BMT::BMT/LSIL (33).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (37).jpg,,,BMT::BMT/LSIL (37).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (38).jpg,,,BMT::BMT/LSIL (38).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (47).jpg,,,BMT::BMT/LSIL (47).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (50).jpg,,,BMT::BMT/LSIL (50).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (55).jpg,,,BMT::BMT/LSIL (55).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (57).jpg,,,BMT::BMT/LSIL (57).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (58).jpg,,,BMT::BMT/LSIL (58).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (7).jpg,,,BMT::BMT/LSIL (7).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (71).jpg,,,BMT::BMT/LSIL (71).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (75).jpg,,,BMT::BMT/LSIL (75).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (76).jpg,,,BMT::BMT/LSIL (76).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (77).jpg,,,BMT::BMT/LSIL (77).jpg,test,LSIL
+BMT,classification,BMT::BMT/LSIL (78).jpg,,,BMT::BMT/LSIL (78).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (79).jpg,,,BMT::BMT/LSIL (79).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (80).jpg,,,BMT::BMT/LSIL (80).jpg,train,LSIL
+BMT,classification,BMT::BMT/LSIL (91).JPG,,,BMT::BMT/LSIL (91).JPG,train,LSIL
+BMT,classification,BMT::BMT/LSIL (94).jpg,,,BMT::BMT/LSIL (94).jpg,val,LSIL
+BMT,classification,BMT::BMT/LSIL (97).jpg,,,BMT::BMT/LSIL (97).jpg,train,LSIL
+BMT,classification,BMT::BMT/NIL (10).jpg,,,BMT::BMT/NIL (10).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (11).jpg,,,BMT::BMT/NIL (11).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (114).JPG,,,BMT::BMT/NIL (114).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (119).JPG,,,BMT::BMT/NIL (119).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (12).jpg,,,BMT::BMT/NIL (12).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (132).JPG,,,BMT::BMT/NIL (132).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (136).JPG,,,BMT::BMT/NIL (136).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (139).JPG,,,BMT::BMT/NIL (139).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (14).jpg,,,BMT::BMT/NIL (14).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (15).jpg,,,BMT::BMT/NIL (15).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (156).JPG,,,BMT::BMT/NIL (156).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (161).JPG,,,BMT::BMT/NIL (161).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (169).JPG,,,BMT::BMT/NIL (169).JPG,val,NIL
+BMT,classification,BMT::BMT/NIL (174).JPG,,,BMT::BMT/NIL (174).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (18).jpg,,,BMT::BMT/NIL (18).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (180).JPG,,,BMT::BMT/NIL (180).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (2).jpg,,,BMT::BMT/NIL (2).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (20).jpg,,,BMT::BMT/NIL (20).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (41).jpg,,,BMT::BMT/NIL (41).jpg,test,NIL
+BMT,classification,BMT::BMT/NIL (43).jpg,,,BMT::BMT/NIL (43).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (45).jpg,,,BMT::BMT/NIL (45).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (47).jpg,,,BMT::BMT/NIL (47).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (5).jpg,,,BMT::BMT/NIL (5).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (51).jpg,,,BMT::BMT/NIL (51).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (55).jpg,,,BMT::BMT/NIL (55).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (58).jpg,,,BMT::BMT/NIL (58).jpg,train,NIL
+BMT,classification,BMT::BMT/NIL (59).JPG,,,BMT::BMT/NIL (59).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (60).JPG,,,BMT::BMT/NIL (60).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (67).JPG,,,BMT::BMT/NIL (67).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (68).JPG,,,BMT::BMT/NIL (68).JPG,test,NIL
+BMT,classification,BMT::BMT/NIL (8).jpg,,,BMT::BMT/NIL (8).jpg,val,NIL
+BMT,classification,BMT::BMT/NIL (91).JPG,,,BMT::BMT/NIL (91).JPG,train,NIL
+BMT,classification,BMT::BMT/NIL (97).JPG,,,BMT::BMT/NIL (97).JPG,test,NIL
+BMT,external multimodal,BMT/HSIL (1).JPG,,,BMT/HSIL (1).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (10).JPG,,,BMT/HSIL (10).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (100).JPG,,,BMT/HSIL (100).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (101).JPG,,,BMT/HSIL (101).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (102).JPG,,,BMT/HSIL (102).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (103).JPG,,,BMT/HSIL (103).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (104).JPG,,,BMT/HSIL (104).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (105).JPG,,,BMT/HSIL (105).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (106).JPG,,,BMT/HSIL (106).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (107).JPG,,,BMT/HSIL (107).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (108).JPG,,,BMT/HSIL (108).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (109).JPG,,,BMT/HSIL (109).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (11).JPG,,,BMT/HSIL (11).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (110).JPG,,,BMT/HSIL (110).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (111).JPG,,,BMT/HSIL (111).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (112).JPG,,,BMT/HSIL (112).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (113).JPG,,,BMT/HSIL (113).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (114).JPG,,,BMT/HSIL (114).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (115).JPG,,,BMT/HSIL (115).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (116).JPG,,,BMT/HSIL (116).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (117).JPG,,,BMT/HSIL (117).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (118).JPG,,,BMT/HSIL (118).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (119).JPG,,,BMT/HSIL (119).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (12).JPG,,,BMT/HSIL (12).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (120).JPG,,,BMT/HSIL (120).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (121).JPG,,,BMT/HSIL (121).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (122).JPG,,,BMT/HSIL (122).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (123).JPG,,,BMT/HSIL (123).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (124).JPG,,,BMT/HSIL (124).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (125).JPG,,,BMT/HSIL (125).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (126).JPG,,,BMT/HSIL (126).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (127).JPG,,,BMT/HSIL (127).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (128).JPG,,,BMT/HSIL (128).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (129).JPG,,,BMT/HSIL (129).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (13).JPG,,,BMT/HSIL (13).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (130).JPG,,,BMT/HSIL (130).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (131).JPG,,,BMT/HSIL (131).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (132).JPG,,,BMT/HSIL (132).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (133).JPG,,,BMT/HSIL (133).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (134).JPG,,,BMT/HSIL (134).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (135).JPG,,,BMT/HSIL (135).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (136).JPG,,,BMT/HSIL (136).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (137).JPG,,,BMT/HSIL (137).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (138).JPG,,,BMT/HSIL (138).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (139).JPG,,,BMT/HSIL (139).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (14).JPG,,,BMT/HSIL (14).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (140).JPG,,,BMT/HSIL (140).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (141).JPG,,,BMT/HSIL (141).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (142).JPG,,,BMT/HSIL (142).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (143).JPG,,,BMT/HSIL (143).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (144).JPG,,,BMT/HSIL (144).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (145).JPG,,,BMT/HSIL (145).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (146).JPG,,,BMT/HSIL (146).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (147).JPG,,,BMT/HSIL (147).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (148).JPG,,,BMT/HSIL (148).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (149).JPG,,,BMT/HSIL (149).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (15).JPG,,,BMT/HSIL (15).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (150).JPG,,,BMT/HSIL (150).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (151).JPG,,,BMT/HSIL (151).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (152).JPG,,,BMT/HSIL (152).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (153).JPG,,,BMT/HSIL (153).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (154).JPG,,,BMT/HSIL (154).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (155).JPG,,,BMT/HSIL (155).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (156).JPG,,,BMT/HSIL (156).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (157).JPG,,,BMT/HSIL (157).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (158).JPG,,,BMT/HSIL (158).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (159).JPG,,,BMT/HSIL (159).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (16).JPG,,,BMT/HSIL (16).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (160).JPG,,,BMT/HSIL (160).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (161).JPG,,,BMT/HSIL (161).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (162).JPG,,,BMT/HSIL (162).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (163).JPG,,,BMT/HSIL (163).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (164).JPG,,,BMT/HSIL (164).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (165).JPG,,,BMT/HSIL (165).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (166).JPG,,,BMT/HSIL (166).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (167).JPG,,,BMT/HSIL (167).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (168).JPG,,,BMT/HSIL (168).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (169).JPG,,,BMT/HSIL (169).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (17).JPG,,,BMT/HSIL (17).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (170).JPG,,,BMT/HSIL (170).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (171).JPG,,,BMT/HSIL (171).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (172).JPG,,,BMT/HSIL (172).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (173).JPG,,,BMT/HSIL (173).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (174).JPG,,,BMT/HSIL (174).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (175).JPG,,,BMT/HSIL (175).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (176).JPG,,,BMT/HSIL (176).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (177).JPG,,,BMT/HSIL (177).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (178).jpg,,,BMT/HSIL (178).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (179).JPG,,,BMT/HSIL (179).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (18).JPG,,,BMT/HSIL (18).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (180).JPG,,,BMT/HSIL (180).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (181).JPG,,,BMT/HSIL (181).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (182).JPG,,,BMT/HSIL (182).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (183).JPG,,,BMT/HSIL (183).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (184).JPG,,,BMT/HSIL (184).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (185).JPG,,,BMT/HSIL (185).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (186).JPG,,,BMT/HSIL (186).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (187).JPG,,,BMT/HSIL (187).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (188).JPG,,,BMT/HSIL (188).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (189).JPG,,,BMT/HSIL (189).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (19).JPG,,,BMT/HSIL (19).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (190).JPG,,,BMT/HSIL (190).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (191).JPG,,,BMT/HSIL (191).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (192).JPG,,,BMT/HSIL (192).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (193).JPG,,,BMT/HSIL (193).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (194).JPG,,,BMT/HSIL (194).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (195).JPG,,,BMT/HSIL (195).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (196).JPG,,,BMT/HSIL (196).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (197).JPG,,,BMT/HSIL (197).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (198).JPG,,,BMT/HSIL (198).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (199).JPG,,,BMT/HSIL (199).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (2).JPG,,,BMT/HSIL (2).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (20).JPG,,,BMT/HSIL (20).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (200).JPG,,,BMT/HSIL (200).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (21).JPG,,,BMT/HSIL (21).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (22).jpg,,,BMT/HSIL (22).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (23).jpg,,,BMT/HSIL (23).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (24).jpg,,,BMT/HSIL (24).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (25).jpg,,,BMT/HSIL (25).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (26).jpg,,,BMT/HSIL (26).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (27).jpg,,,BMT/HSIL (27).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (28).jpg,,,BMT/HSIL (28).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (29).jpg,,,BMT/HSIL (29).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (3).JPG,,,BMT/HSIL (3).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (30).jpg,,,BMT/HSIL (30).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (31).jpg,,,BMT/HSIL (31).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (32).jpg,,,BMT/HSIL (32).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (33).jpg,,,BMT/HSIL (33).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (34).jpg,,,BMT/HSIL (34).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (35).jpg,,,BMT/HSIL (35).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (36).jpg,,,BMT/HSIL (36).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (37).jpg,,,BMT/HSIL (37).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (38).jpg,,,BMT/HSIL (38).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (39).jpg,,,BMT/HSIL (39).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (4).JPG,,,BMT/HSIL (4).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (40).jpg,,,BMT/HSIL (40).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (41).jpg,,,BMT/HSIL (41).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (42).jpg,,,BMT/HSIL (42).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (43).jpg,,,BMT/HSIL (43).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (44).jpg,,,BMT/HSIL (44).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (45).jpg,,,BMT/HSIL (45).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (46).jpg,,,BMT/HSIL (46).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (47).jpg,,,BMT/HSIL (47).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (48).jpg,,,BMT/HSIL (48).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (49).jpg,,,BMT/HSIL (49).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (5).JPG,,,BMT/HSIL (5).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (50).jpg,,,BMT/HSIL (50).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (51).jpg,,,BMT/HSIL (51).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (52).jpg,,,BMT/HSIL (52).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (53).jpg,,,BMT/HSIL (53).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (54).jpg,,,BMT/HSIL (54).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (55).jpg,,,BMT/HSIL (55).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (56).jpg,,,BMT/HSIL (56).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (57).jpg,,,BMT/HSIL (57).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (58).jpg,,,BMT/HSIL (58).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (59).jpg,,,BMT/HSIL (59).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (6).JPG,,,BMT/HSIL (6).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (60).jpg,,,BMT/HSIL (60).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (61).jpg,,,BMT/HSIL (61).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (62).jpg,,,BMT/HSIL (62).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (63).jpg,,,BMT/HSIL (63).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (64).jpg,,,BMT/HSIL (64).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (65).jpg,,,BMT/HSIL (65).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (66).jpg,,,BMT/HSIL (66).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (67).jpg,,,BMT/HSIL (67).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (68).jpg,,,BMT/HSIL (68).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (69).jpg,,,BMT/HSIL (69).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (7).JPG,,,BMT/HSIL (7).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (70).JPG,,,BMT/HSIL (70).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (71).JPG,,,BMT/HSIL (71).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (72).JPG,,,BMT/HSIL (72).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (73).JPG,,,BMT/HSIL (73).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (74).JPG,,,BMT/HSIL (74).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (75).JPG,,,BMT/HSIL (75).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (76).JPG,,,BMT/HSIL (76).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (77).JPG,,,BMT/HSIL (77).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (78).JPG,,,BMT/HSIL (78).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (79).JPG,,,BMT/HSIL (79).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (8).JPG,,,BMT/HSIL (8).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (80).JPG,,,BMT/HSIL (80).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (81).JPG,,,BMT/HSIL (81).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (82).JPG,,,BMT/HSIL (82).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (83).JPG,,,BMT/HSIL (83).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (84).JPG,,,BMT/HSIL (84).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (85).JPG,,,BMT/HSIL (85).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (86).JPG,,,BMT/HSIL (86).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (87).JPG,,,BMT/HSIL (87).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (88).JPG,,,BMT/HSIL (88).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (89).JPG,,,BMT/HSIL (89).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (9).JPG,,,BMT/HSIL (9).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (90).JPG,,,BMT/HSIL (90).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (91).JPG,,,BMT/HSIL (91).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (92).JPG,,,BMT/HSIL (92).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (93).JPG,,,BMT/HSIL (93).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (94).JPG,,,BMT/HSIL (94).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (95).JPG,,,BMT/HSIL (95).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (96).JPG,,,BMT/HSIL (96).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (97).JPG,,,BMT/HSIL (97).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (98).JPG,,,BMT/HSIL (98).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/HSIL (99).JPG,,,BMT/HSIL (99).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:high_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (1).jpg,,,BMT/LSIL (1).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (10).jpg,,,BMT/LSIL (10).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (100).jpg,,,BMT/LSIL (100).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (101).jpg,,,BMT/LSIL (101).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (102).jpg,,,BMT/LSIL (102).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (103).jpg,,,BMT/LSIL (103).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (104).jpg,,,BMT/LSIL (104).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (105).jpg,,,BMT/LSIL (105).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (106).jpg,,,BMT/LSIL (106).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (107).jpg,,,BMT/LSIL (107).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (108).jpg,,,BMT/LSIL (108).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (109).jpg,,,BMT/LSIL (109).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (11).jpg,,,BMT/LSIL (11).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (110).JPG,,,BMT/LSIL (110).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (111).JPG,,,BMT/LSIL (111).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (112).JPG,,,BMT/LSIL (112).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (113).JPG,,,BMT/LSIL (113).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (114).JPG,,,BMT/LSIL (114).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (115).JPG,,,BMT/LSIL (115).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (116).JPG,,,BMT/LSIL (116).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (117).JPG,,,BMT/LSIL (117).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (118).JPG,,,BMT/LSIL (118).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (119).JPG,,,BMT/LSIL (119).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (12).jpg,,,BMT/LSIL (12).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (120).JPG,,,BMT/LSIL (120).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (121).JPG,,,BMT/LSIL (121).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (122).JPG,,,BMT/LSIL (122).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (123).JPG,,,BMT/LSIL (123).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (124).JPG,,,BMT/LSIL (124).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (125).JPG,,,BMT/LSIL (125).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (126).JPG,,,BMT/LSIL (126).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (127).JPG,,,BMT/LSIL (127).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (128).JPG,,,BMT/LSIL (128).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (129).JPG,,,BMT/LSIL (129).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (13).jpg,,,BMT/LSIL (13).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (130).JPG,,,BMT/LSIL (130).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (131).JPG,,,BMT/LSIL (131).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (132).JPG,,,BMT/LSIL (132).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (133).JPG,,,BMT/LSIL (133).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (134).JPG,,,BMT/LSIL (134).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (135).JPG,,,BMT/LSIL (135).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (136).JPG,,,BMT/LSIL (136).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (137).JPG,,,BMT/LSIL (137).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (138).JPG,,,BMT/LSIL (138).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (139).JPG,,,BMT/LSIL (139).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (14).jpg,,,BMT/LSIL (14).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (140).JPG,,,BMT/LSIL (140).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (141).JPG,,,BMT/LSIL (141).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (142).JPG,,,BMT/LSIL (142).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (143).JPG,,,BMT/LSIL (143).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (144).JPG,,,BMT/LSIL (144).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (145).JPG,,,BMT/LSIL (145).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (146).JPG,,,BMT/LSIL (146).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (147).JPG,,,BMT/LSIL (147).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (148).JPG,,,BMT/LSIL (148).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (149).JPG,,,BMT/LSIL (149).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (15).jpg,,,BMT/LSIL (15).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (150).JPG,,,BMT/LSIL (150).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (151).JPG,,,BMT/LSIL (151).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (152).JPG,,,BMT/LSIL (152).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (153).JPG,,,BMT/LSIL (153).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (154).JPG,,,BMT/LSIL (154).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (155).JPG,,,BMT/LSIL (155).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (156).JPG,,,BMT/LSIL (156).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (157).JPG,,,BMT/LSIL (157).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (158).JPG,,,BMT/LSIL (158).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (159).JPG,,,BMT/LSIL (159).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (16).jpg,,,BMT/LSIL (16).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (160).JPG,,,BMT/LSIL (160).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (161).JPG,,,BMT/LSIL (161).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (162).JPG,,,BMT/LSIL (162).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (163).JPG,,,BMT/LSIL (163).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (164).JPG,,,BMT/LSIL (164).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (165).JPG,,,BMT/LSIL (165).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (166).JPG,,,BMT/LSIL (166).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (167).JPG,,,BMT/LSIL (167).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (168).JPG,,,BMT/LSIL (168).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (169).JPG,,,BMT/LSIL (169).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (17).jpg,,,BMT/LSIL (17).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (170).JPG,,,BMT/LSIL (170).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (171).JPG,,,BMT/LSIL (171).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (172).JPG,,,BMT/LSIL (172).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (173).JPG,,,BMT/LSIL (173).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (174).JPG,,,BMT/LSIL (174).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (175).JPG,,,BMT/LSIL (175).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (176).jpg,,,BMT/LSIL (176).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (177).jpg,,,BMT/LSIL (177).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (178).jpg,,,BMT/LSIL (178).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (179).jpg,,,BMT/LSIL (179).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (18).jpg,,,BMT/LSIL (18).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (180).jpg,,,BMT/LSIL (180).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (181).jpg,,,BMT/LSIL (181).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (182).jpg,,,BMT/LSIL (182).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (183).jpg,,,BMT/LSIL (183).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (184).jpg,,,BMT/LSIL (184).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (185).JPG,,,BMT/LSIL (185).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (186).JPG,,,BMT/LSIL (186).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (187).JPG,,,BMT/LSIL (187).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (188).JPG,,,BMT/LSIL (188).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (189).JPG,,,BMT/LSIL (189).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (19).jpg,,,BMT/LSIL (19).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (190).jpg,,,BMT/LSIL (190).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (191).jpg,,,BMT/LSIL (191).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (192).jpg,,,BMT/LSIL (192).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (193).jpg,,,BMT/LSIL (193).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (194).jpg,,,BMT/LSIL (194).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (195).jpg,,,BMT/LSIL (195).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (196).jpg,,,BMT/LSIL (196).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (197).jpg,,,BMT/LSIL (197).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (198).jpg,,,BMT/LSIL (198).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (199).jpg,,,BMT/LSIL (199).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (2).jpg,,,BMT/LSIL (2).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (20).jpg,,,BMT/LSIL (20).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (200).jpg,,,BMT/LSIL (200).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (21).jpg,,,BMT/LSIL (21).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (22).jpg,,,BMT/LSIL (22).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (23).jpg,,,BMT/LSIL (23).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (24).jpg,,,BMT/LSIL (24).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (25).jpg,,,BMT/LSIL (25).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (26).jpg,,,BMT/LSIL (26).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (27).jpg,,,BMT/LSIL (27).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (28).jpg,,,BMT/LSIL (28).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (29).jpg,,,BMT/LSIL (29).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (3).jpg,,,BMT/LSIL (3).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (30).jpg,,,BMT/LSIL (30).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (31).jpg,,,BMT/LSIL (31).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (32).jpg,,,BMT/LSIL (32).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (33).jpg,,,BMT/LSIL (33).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (34).jpg,,,BMT/LSIL (34).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (35).jpg,,,BMT/LSIL (35).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (36).jpg,,,BMT/LSIL (36).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (37).jpg,,,BMT/LSIL (37).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (38).jpg,,,BMT/LSIL (38).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (39).jpg,,,BMT/LSIL (39).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (4).jpg,,,BMT/LSIL (4).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (40).jpg,,,BMT/LSIL (40).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (41).jpg,,,BMT/LSIL (41).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (42).jpg,,,BMT/LSIL (42).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (43).jpg,,,BMT/LSIL (43).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (44).jpg,,,BMT/LSIL (44).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (45).jpg,,,BMT/LSIL (45).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (46).jpg,,,BMT/LSIL (46).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (47).jpg,,,BMT/LSIL (47).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (48).jpg,,,BMT/LSIL (48).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (49).jpg,,,BMT/LSIL (49).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (5).jpg,,,BMT/LSIL (5).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (50).jpg,,,BMT/LSIL (50).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (51).jpg,,,BMT/LSIL (51).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (52).jpg,,,BMT/LSIL (52).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (53).jpg,,,BMT/LSIL (53).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (54).jpg,,,BMT/LSIL (54).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (55).jpg,,,BMT/LSIL (55).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (56).jpg,,,BMT/LSIL (56).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (57).jpg,,,BMT/LSIL (57).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (58).jpg,,,BMT/LSIL (58).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (59).jpg,,,BMT/LSIL (59).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (6).jpg,,,BMT/LSIL (6).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (60).jpg,,,BMT/LSIL (60).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (61).jpg,,,BMT/LSIL (61).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (62).jpg,,,BMT/LSIL (62).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (63).jpg,,,BMT/LSIL (63).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (64).jpg,,,BMT/LSIL (64).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (65).jpg,,,BMT/LSIL (65).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (66).jpg,,,BMT/LSIL (66).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (67).jpg,,,BMT/LSIL (67).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (68).jpg,,,BMT/LSIL (68).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (69).jpg,,,BMT/LSIL (69).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (7).jpg,,,BMT/LSIL (7).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (70).jpg,,,BMT/LSIL (70).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (71).jpg,,,BMT/LSIL (71).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (72).jpg,,,BMT/LSIL (72).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (73).jpg,,,BMT/LSIL (73).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (74).jpg,,,BMT/LSIL (74).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (75).jpg,,,BMT/LSIL (75).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (76).jpg,,,BMT/LSIL (76).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (77).jpg,,,BMT/LSIL (77).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (78).jpg,,,BMT/LSIL (78).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (79).jpg,,,BMT/LSIL (79).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (8).jpg,,,BMT/LSIL (8).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (80).jpg,,,BMT/LSIL (80).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (81).jpg,,,BMT/LSIL (81).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (82).jpg,,,BMT/LSIL (82).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (83).jpg,,,BMT/LSIL (83).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (84).jpg,,,BMT/LSIL (84).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (85).jpg,,,BMT/LSIL (85).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (86).jpg,,,BMT/LSIL (86).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (87).jpg,,,BMT/LSIL (87).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (88).jpg,,,BMT/LSIL (88).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (89).jpg,,,BMT/LSIL (89).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (9).jpg,,,BMT/LSIL (9).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (90).jpg,,,BMT/LSIL (90).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (91).JPG,,,BMT/LSIL (91).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (92).JPG,,,BMT/LSIL (92).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (93).jpg,,,BMT/LSIL (93).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (94).jpg,,,BMT/LSIL (94).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (95).jpg,,,BMT/LSIL (95).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (96).jpg,,,BMT/LSIL (96).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (97).jpg,,,BMT/LSIL (97).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (98).jpg,,,BMT/LSIL (98).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/LSIL (99).jpg,,,BMT/LSIL (99).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:low_grade_squamous_intraepithelial_lesion
+BMT,external multimodal,BMT/NIL (1).jpg,,,BMT/NIL (1).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (10).jpg,,,BMT/NIL (10).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (100).JPG,,,BMT/NIL (100).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (101).JPG,,,BMT/NIL (101).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (102).JPG,,,BMT/NIL (102).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (103).JPG,,,BMT/NIL (103).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (104).JPG,,,BMT/NIL (104).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (105).JPG,,,BMT/NIL (105).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (106).JPG,,,BMT/NIL (106).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (107).JPG,,,BMT/NIL (107).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (108).JPG,,,BMT/NIL (108).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (109).JPG,,,BMT/NIL (109).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (11).jpg,,,BMT/NIL (11).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (110).JPG,,,BMT/NIL (110).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (111).JPG,,,BMT/NIL (111).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (112).JPG,,,BMT/NIL (112).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (113).JPG,,,BMT/NIL (113).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (114).JPG,,,BMT/NIL (114).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (115).JPG,,,BMT/NIL (115).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (116).JPG,,,BMT/NIL (116).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (117).JPG,,,BMT/NIL (117).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (118).JPG,,,BMT/NIL (118).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (119).JPG,,,BMT/NIL (119).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (12).jpg,,,BMT/NIL (12).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (120).JPG,,,BMT/NIL (120).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (121).JPG,,,BMT/NIL (121).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (122).JPG,,,BMT/NIL (122).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (123).JPG,,,BMT/NIL (123).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (124).JPG,,,BMT/NIL (124).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (125).JPG,,,BMT/NIL (125).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (126).JPG,,,BMT/NIL (126).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (127).JPG,,,BMT/NIL (127).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (128).JPG,,,BMT/NIL (128).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (129).JPG,,,BMT/NIL (129).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (13).jpg,,,BMT/NIL (13).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (130).JPG,,,BMT/NIL (130).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (131).JPG,,,BMT/NIL (131).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (132).JPG,,,BMT/NIL (132).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (133).JPG,,,BMT/NIL (133).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (134).JPG,,,BMT/NIL (134).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (135).JPG,,,BMT/NIL (135).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (136).JPG,,,BMT/NIL (136).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (137).JPG,,,BMT/NIL (137).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (138).JPG,,,BMT/NIL (138).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (139).JPG,,,BMT/NIL (139).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (14).jpg,,,BMT/NIL (14).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (140).JPG,,,BMT/NIL (140).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (141).JPG,,,BMT/NIL (141).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (142).JPG,,,BMT/NIL (142).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (143).JPG,,,BMT/NIL (143).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (144).JPG,,,BMT/NIL (144).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (145).JPG,,,BMT/NIL (145).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (146).JPG,,,BMT/NIL (146).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (147).JPG,,,BMT/NIL (147).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (148).JPG,,,BMT/NIL (148).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (149).JPG,,,BMT/NIL (149).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (15).jpg,,,BMT/NIL (15).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (150).JPG,,,BMT/NIL (150).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (151).JPG,,,BMT/NIL (151).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (152).JPG,,,BMT/NIL (152).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (153).JPG,,,BMT/NIL (153).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (154).JPG,,,BMT/NIL (154).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (155).JPG,,,BMT/NIL (155).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (156).JPG,,,BMT/NIL (156).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (157).JPG,,,BMT/NIL (157).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (158).JPG,,,BMT/NIL (158).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (159).JPG,,,BMT/NIL (159).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (16).jpg,,,BMT/NIL (16).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (160).JPG,,,BMT/NIL (160).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (161).JPG,,,BMT/NIL (161).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (162).JPG,,,BMT/NIL (162).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (163).JPG,,,BMT/NIL (163).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (164).JPG,,,BMT/NIL (164).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (165).JPG,,,BMT/NIL (165).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (166).JPG,,,BMT/NIL (166).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (167).JPG,,,BMT/NIL (167).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (168).JPG,,,BMT/NIL (168).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (169).JPG,,,BMT/NIL (169).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (17).jpg,,,BMT/NIL (17).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (170).JPG,,,BMT/NIL (170).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (171).JPG,,,BMT/NIL (171).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (172).JPG,,,BMT/NIL (172).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (173).JPG,,,BMT/NIL (173).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (174).JPG,,,BMT/NIL (174).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (175).JPG,,,BMT/NIL (175).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (176).JPG,,,BMT/NIL (176).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (177).JPG,,,BMT/NIL (177).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (178).JPG,,,BMT/NIL (178).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (179).JPG,,,BMT/NIL (179).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (18).jpg,,,BMT/NIL (18).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (180).JPG,,,BMT/NIL (180).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (181).jpg,,,BMT/NIL (181).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (182).jpg,,,BMT/NIL (182).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (183).jpg,,,BMT/NIL (183).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (184).jpg,,,BMT/NIL (184).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (185).jpg,,,BMT/NIL (185).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (186).jpg,,,BMT/NIL (186).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (187).jpg,,,BMT/NIL (187).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (188).jpg,,,BMT/NIL (188).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (189).jpg,,,BMT/NIL (189).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (19).jpg,,,BMT/NIL (19).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (190).jpg,,,BMT/NIL (190).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (191).jpg,,,BMT/NIL (191).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (192).jpg,,,BMT/NIL (192).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (193).jpg,,,BMT/NIL (193).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (194).jpg,,,BMT/NIL (194).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (195).jpg,,,BMT/NIL (195).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (196).jpg,,,BMT/NIL (196).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (197).jpg,,,BMT/NIL (197).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (198).jpg,,,BMT/NIL (198).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (199).jpg,,,BMT/NIL (199).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (2).jpg,,,BMT/NIL (2).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (20).jpg,,,BMT/NIL (20).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (200).jpg,,,BMT/NIL (200).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (21).jpg,,,BMT/NIL (21).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (22).jpg,,,BMT/NIL (22).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (23).jpg,,,BMT/NIL (23).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (24).jpg,,,BMT/NIL (24).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (25).jpg,,,BMT/NIL (25).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (26).jpg,,,BMT/NIL (26).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (27).jpg,,,BMT/NIL (27).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (28).jpg,,,BMT/NIL (28).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (29).jpg,,,BMT/NIL (29).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (3).jpg,,,BMT/NIL (3).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (30).jpg,,,BMT/NIL (30).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (31).jpg,,,BMT/NIL (31).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (32).jpg,,,BMT/NIL (32).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (33).jpg,,,BMT/NIL (33).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (34).jpg,,,BMT/NIL (34).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (35).jpg,,,BMT/NIL (35).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (36).jpg,,,BMT/NIL (36).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (37).jpg,,,BMT/NIL (37).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (38).jpg,,,BMT/NIL (38).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (39).jpg,,,BMT/NIL (39).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (4).jpg,,,BMT/NIL (4).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (40).jpg,,,BMT/NIL (40).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (41).jpg,,,BMT/NIL (41).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (42).jpg,,,BMT/NIL (42).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (43).jpg,,,BMT/NIL (43).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (44).jpg,,,BMT/NIL (44).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (45).jpg,,,BMT/NIL (45).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (46).jpg,,,BMT/NIL (46).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (47).jpg,,,BMT/NIL (47).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (48).jpg,,,BMT/NIL (48).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (49).jpg,,,BMT/NIL (49).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (5).jpg,,,BMT/NIL (5).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (50).jpg,,,BMT/NIL (50).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (51).jpg,,,BMT/NIL (51).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (52).jpg,,,BMT/NIL (52).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (53).jpg,,,BMT/NIL (53).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (54).jpg,,,BMT/NIL (54).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (55).jpg,,,BMT/NIL (55).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (56).jpg,,,BMT/NIL (56).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (57).jpg,,,BMT/NIL (57).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (58).jpg,,,BMT/NIL (58).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (59).JPG,,,BMT/NIL (59).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (6).jpg,,,BMT/NIL (6).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (60).JPG,,,BMT/NIL (60).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (61).JPG,,,BMT/NIL (61).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (62).JPG,,,BMT/NIL (62).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (63).JPG,,,BMT/NIL (63).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (64).JPG,,,BMT/NIL (64).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (65).JPG,,,BMT/NIL (65).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (66).JPG,,,BMT/NIL (66).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (67).JPG,,,BMT/NIL (67).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (68).JPG,,,BMT/NIL (68).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (69).JPG,,,BMT/NIL (69).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (7).jpg,,,BMT/NIL (7).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (70).JPG,,,BMT/NIL (70).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (71).JPG,,,BMT/NIL (71).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (72).JPG,,,BMT/NIL (72).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (73).JPG,,,BMT/NIL (73).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (74).JPG,,,BMT/NIL (74).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (75).JPG,,,BMT/NIL (75).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (76).JPG,,,BMT/NIL (76).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (77).JPG,,,BMT/NIL (77).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (78).JPG,,,BMT/NIL (78).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (79).JPG,,,BMT/NIL (79).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (8).jpg,,,BMT/NIL (8).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (80).JPG,,,BMT/NIL (80).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (81).JPG,,,BMT/NIL (81).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (82).JPG,,,BMT/NIL (82).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (83).JPG,,,BMT/NIL (83).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (84).JPG,,,BMT/NIL (84).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (85).JPG,,,BMT/NIL (85).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (86).JPG,,,BMT/NIL (86).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (87).JPG,,,BMT/NIL (87).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (88).JPG,,,BMT/NIL (88).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (89).JPG,,,BMT/NIL (89).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (9).jpg,,,BMT/NIL (9).jpg,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (90).JPG,,,BMT/NIL (90).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (91).JPG,,,BMT/NIL (91).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (92).JPG,,,BMT/NIL (92).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (93).JPG,,,BMT/NIL (93).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (94).JPG,,,BMT/NIL (94).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (95).JPG,,,BMT/NIL (95).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (96).JPG,,,BMT/NIL (96).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (97).JPG,,,BMT/NIL (97).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (98).JPG,,,BMT/NIL (98).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
+BMT,external multimodal,BMT/NIL (99).JPG,,,BMT/NIL (99).JPG,external_test,cyto:v1:cervical_cytology:diagnostic_category:negative_for_intraepithelial_lesion_or_malignancy
