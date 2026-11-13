@@ -8,7 +8,14 @@ Use the pretrained checkpoints to [extract image embeddings](#extract-image-embe
 
 ## Installation
 
-From the CELIA directory, install the Python dependencies. Use Python 3.10 or later and a PyTorch build for your device. Ascend users also need a matching `torch_npu` installation.
+Clone the repository and enter the CELIA directory.
+
+```sh
+git clone https://github.com/HuangYuKaiLI1031/CELIA.git
+cd CELIA
+```
+
+Install the Python dependencies. Use Python 3.10 or later and a PyTorch build for your device. Ascend users also need a matching `torch_npu` installation.
 
 ```sh
 python -m pip install -r requirements.txt
