@@ -137,6 +137,104 @@ question = "Which label best fits the cell?\nA. Artefact\nB. Myeloblast\nC. Blas
 print(ask(image, question, ["A", "B", "C", "D"]))
 ```
 
+## Benchmark evaluation
+
+The evaluation entry points below operate on user-supplied inputs. Full benchmark
+images, evaluation manifests, question banks, retrieval relevance labels and
+retrieval scoring scripts are not included in this repository. Model weights and
+base models must be obtained as described above. Dataset access is subject to
+the original providers' terms.
+
+### Vision-only evaluation
+
+To extract frozen features, prepare a CSV with columns `image_path`, `label`,
+`split` and `dataset_name`. Paths may be relative to `--image-root`.
+
+```sh
+python evaluation/visual/extract_features.py \
+  --manifest /path/to/visual_manifest.csv --image-root /path/to/images \
+  --output results/visual_features.npz --device cpu
+```
+
+The feature archive can be used by the following classification entry points.
+Linear probing writes both metrics and sample-level predictions.
+
+```sh
+python evaluation/visual/linear_from_features.py \
+  --features results/visual_features.npz --model CELIA \
+  --output-dir results/linear --predictions results/linear_predictions.csv
+
+python evaluation/visual/knn.py \
+  --features results/visual_features.npz --output results/knn.json
+
+python evaluation/visual/few_shot.py \
+  --features results/visual_features.npz --output results/few_shot.json
+
+python evaluation/visual/limited_label.py \
+  --features results/visual_features.npz --output results/limited_label.json \
+  --fractions 0.01 0.05 0.10 0.25 1.0
+```
+
+The repository also provides `evaluation/visual/segmentation.py`,
+`evaluation/visual/detection.py` and `evaluation/visual/counting.py`. These
+evaluations require their corresponding source images and annotations.
+
+### Zero-shot classification
+
+Supply an image manifest with `concept_id`, `dataset_name` and either
+`image_path` or `resolved_image_path`. The independent concept table must
+contain `concept_id` and a text column. For example, when that column is named
+`text`, run:
+
+```sh
+python evaluation/multimodal/run_zero_shot.py \
+  --manifest /path/to/zero_shot_images.csv \
+  --concepts /path/to/concept_texts.csv --text-field text \
+  --image-root /path/to/images --output-dir results/zero_shot --device auto
+```
+
+For dataset-restricted classification, the candidate set for a dataset contains
+the concepts represented in that dataset's reference labels. Predictions are
+pooled across datasets before concept-level F1 scores are averaged. Global
+ranking uses the complete supplied concept bank. The paper evaluated 94,632
+images across 13 datasets using 64 concepts, including 37 seen and 27 unseen
+concepts.
+
+### Cross-modal retrieval
+
+The six-pair example can be run as described in the [batch example and input
+format](examples/README.md#match-images-and-captions-from-a-csv). For the
+source-annotated bidirectional benchmark, prepare the full retrieval dataset and
+its scoring scripts in a separate directory:
+
+```sh
+python evaluation/multimodal/run_retrieval.py \
+  --data-root /path/to/CELIA_retrieval_eval \
+  --output-dir results/retrieval --device auto
+```
+
+The data directory must contain `images.jsonl`, the full-caption and
+attribute-query text and relevance files under `experiments/`, and
+`scripts/make_similarity.py` and `scripts/evaluate_retrieval.py`. Image records
+must provide `roi_path`. Both image-to-text and text-to-image retrieval are
+evaluated. `--reuse-features` can reuse compatible cached embeddings.
+
+### Structured VQA evaluation
+
+The paper's structured VQA benchmark contains 339,867 questions over 94,032
+images from 12 datasets. Supply a compatible question JSONL with an `image`
+path for each record and provide the corresponding image root.
+
+```sh
+python evaluation/multimodal/run_vqa_eval.py \
+  --questions /path/to/questions.jsonl --image-root /path/to/images \
+  --output results/vqa.json --device auto
+```
+
+The four question formats are random four-way, hard four-way, affirmative
+yes/no and negative yes/no. The overall score is the equal-weight mean of the
+four format-specific accuracies.
+
 ## External visual-transfer datasets
 
 The table below reproduces Supplementary Table 2. The benchmark includes 25 datasets covering 14 classification, 8 segmentation, 6 detection and 3 counting dataset–task evaluations. Classification was evaluated with linear probing and k-nearest neighbours (KNN).
