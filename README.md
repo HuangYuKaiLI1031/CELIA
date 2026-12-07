@@ -2,9 +2,19 @@
 
 **A cell-aware vision–language foundation model for cytopathology**
 
-CELIA (Cell-aware Encoder with Language–Image Alignment) was developed for cytology specimens ranging from peripheral blood smears to thyroid aspirates. We pretrained its visual encoder on 998,150 images spanning eight cytopathology settings, using cell-probability maps to guide the selection of image crops and patches to mask.
+CELIA (Cell-aware Encoder with Language–Image Alignment) is a cell-aware vision–language foundation model for cytopathology. Its visual encoder was pretrained on 998,150 images from eight cytopathology settings, using cell-probability maps to guide image-view and masked-target selection.
 
-Use the pretrained checkpoints to [extract image embeddings](#extract-image-embeddings), [match images to class labels or morphological descriptions](#match-an-image-to-text), or [answer structured questions about an image](#answer-a-question-about-an-image).
+The released checkpoints support [image embedding extraction](#extract-image-embeddings), [image–text matching](#match-an-image-to-text) and [structured visual question answering](#answer-a-question-about-an-image).
+
+## Contents
+
+- [Installation and model weights](#installation)
+- [Image embeddings](#extract-image-embeddings)
+- [Image–text matching](#match-an-image-to-text)
+- [Structured visual question answering](#answer-a-question-about-an-image)
+- [Benchmark evaluation](#benchmark-evaluation)
+- [External visual-transfer datasets](#external-visual-transfer-datasets)
+- [Acknowledgements](#acknowledgements) and [licenses](#licenses)
 
 ## Installation
 
@@ -21,6 +31,8 @@ Install the Python dependencies. Use Python 3.10 or later and a PyTorch build fo
 python -m pip install -r requirements.txt
 ```
 
+### Model weights
+
 Download `CELIA-weights.zip` using the Zenodo link in the paper's Code availability section. Create a `weights/` directory in the repository root and extract the three `.pth` files into it. For multimodal inference, download the third-party base model for your task, including its configuration, tokenizer and weights, from the linked revision.
 
 | Task | CELIA checkpoints | Base model to download |
@@ -29,7 +41,9 @@ Download `CELIA-weights.zip` using the Zenodo link in the paper's Code availabil
 | Image–text matching | `CELIA_visual.pth` and `CELIA_alignment.pth` | [PubMedBERT](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/e1354b7a3a09615f6aba48dfad4b7a613eef7062) → `base_models/pubmedbert/` |
 | Structured VQA | `CELIA_visual.pth` and `CELIA_vqa.pth` | [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/tree/aa8e72537993ba99e69dfaafa59ed015b17504d1) → `base_models/qwen2.5-3b/` |
 
-Run this setup once in a Python session or notebook started from the CELIA directory. Then run the example for your task.
+### Shared setup
+
+Run the following setup once in a Python session or notebook started from the CELIA directory. The Python examples below build on this setup.
 
 ```python
 import sys
@@ -103,7 +117,7 @@ Each score is the cosine similarity between the image and each candidate text. H
 
 **Built with Qwen.**
 
-Supply an image and an English yes/no or four-option question. The model scores the allowed answers and returns the highest-scoring one. This example takes a single cell image and a yes/no question.
+Supply an image and an English yes/no or four-option question. The model scores the candidate answer tokens and returns the highest-scoring answer. This example takes a single cell image and a yes/no question.
 
 ```python
 from cyto_runtime import build_multimodal_preprocess, load_vqa_model
@@ -319,6 +333,6 @@ For DINOv3, please cite Siméoni et al., [DINOv3](https://arxiv.org/abs/2508.101
 
 ## Licenses
 
-The included DINOv3 components and CELIA visual weights derived from DINOv3 are subject to the [DINOv3 License](LICENSE.md). Distributions of DINOv3 materials or their derivatives must include a copy of that license. The root `LICENSE.md` contains the DINOv3 License; no separate license for CELIA-original materials is specified here.
+The CELIA-original code files listed in the [license scope](LICENSE-SCOPE.md) are released under the [MIT License](LICENSE-CELIA-MIT). The bundled DINOv3 components and CELIA visual weights derived from DINOv3 are subject to the [DINOv3 License](LICENSE.md). Distributions of DINOv3 materials or their derivatives must include a copy of that license. The root `LICENSE.md` contains the DINOv3 License.
 
 The [Qwen2.5-3B-Instruct base model](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) is subject to the [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE), which permits non-commercial research and evaluation. Redistribution of its materials or derivatives is subject to that license. Other third-party models, software and datasets are subject to their respective licenses and access terms.
