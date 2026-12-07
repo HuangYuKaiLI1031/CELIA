@@ -101,6 +101,8 @@ Each score is the cosine similarity between the image and each candidate text. H
 
 ## Answer a question about an image
 
+**Built with Qwen.**
+
 Supply an image and an English yes/no or four-option question. The model scores the allowed answers and returns the highest-scoring one. This example takes a single cell image and a yes/no question.
 
 ```python
@@ -269,6 +271,8 @@ Yes indicates an evaluated task. A dash indicates a task not evaluated. Oral cyt
 
 Dataset access and reuse are subject to provider terms. Obtain third-party images and annotations from the linked sources.
 
+The vision–language evaluations also used [Singpath-CytoText](https://huggingface.co/datasets/zqiu96/Singpath_CytoText) and [WBCAtt](https://rose1.ntu.edu.sg/dataset/WBCAtt/). Pretraining data sources are listed in Supplementary Table 1 of the paper.
+
 ### Dataset sources
 
 - **D1** APCData dataset. [doi:10.17632/ytd568rh3p.1](https://doi.org/10.17632/ytd568rh3p.1).
@@ -301,9 +305,13 @@ Dataset access and reuse are subject to provider terms. Obtain third-party image
 
 ## Acknowledgements
 
-We thank the [DINOv3 team at Meta](https://github.com/facebookresearch/dinov3) for their code and pretrained models. CELIA's visual encoder was initialised from DINOv3, and this repository includes DINOv3 inference components.
+We thank the [DINOv3 team at Meta](https://github.com/facebookresearch/dinov3) for their code and pretrained models. CELIA's visual encoder was initialised from [DINOv3 ViT-L/16 weights](https://huggingface.co/timm/vit_large_patch16_dinov3.lvd1689m/tree/30c1109559f65dea34316b0d4842d35c5771fe11) distributed via [timm](https://github.com/huggingface/pytorch-image-models), and this repository includes DINOv3 inference components.
 
-We also thank the creators of [PubMedBERT/BiomedBERT](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext) and [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct), used for vision–language alignment and structured VQA, respectively. [Cellpose-SAM](https://github.com/MouseLand/cellpose) was used to generate cell-probability maps for visual pretraining. We thank the contributors of the datasets listed above for making their resources available.
+We thank the developers of [Cellpose-SAM](https://github.com/MouseLand/cellpose), used to generate cell-probability maps for visual pretraining; [PubMedBERT/BiomedBERT](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext), used for vision–language alignment; [Qwen3-VL-32B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct), used to generate category and visual descriptions; and [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct), used for structured VQA.
+
+We thank the teams behind the [CROWN](https://github.com/LexieK7/CROWN) ([weights](https://huggingface.co/LexieK/Crown)) and [UNI](https://github.com/MahmoodLab/UNI) comparison models, and the contributors of the datasets referenced above and in the paper.
+
+This work also uses [PyTorch](https://github.com/pytorch/pytorch), [torchvision](https://github.com/pytorch/vision), [Transformers](https://github.com/huggingface/transformers), [NumPy](https://github.com/numpy/numpy), [SciPy](https://github.com/scipy/scipy), [pandas](https://github.com/pandas-dev/pandas), [scikit-learn](https://github.com/scikit-learn/scikit-learn), [openpyxl](https://foss.heptapod.net/openpyxl/openpyxl), [Pillow](https://github.com/python-pillow/Pillow), [PyYAML](https://github.com/yaml/pyyaml) and [filelock](https://github.com/tox-dev/filelock). We thank their contributors.
 
 ## Citing DINOv3
 
@@ -311,6 +319,6 @@ For DINOv3, please cite Siméoni et al., [DINOv3](https://arxiv.org/abs/2508.101
 
 ## Licenses
 
-The bundled DINOv3 components are subject to the [DINOv3 License](LICENSE.md). Qwen2.5-3B-Instruct is subject to the [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE). Other models and datasets are subject to their respective licenses and access terms.
+The included DINOv3 components and CELIA visual weights derived from DINOv3 are subject to the [DINOv3 License](LICENSE.md). Distributions of DINOv3 materials or their derivatives must include a copy of that license. The root `LICENSE.md` contains the DINOv3 License; no separate license for CELIA-original materials is specified here.
 
-Built with Qwen.
+The [Qwen2.5-3B-Instruct base model](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) is subject to the [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE), which permits non-commercial research and evaluation. Redistribution of its materials or derivatives is subject to that license. Other third-party models, software and datasets are subject to their respective licenses and access terms.
