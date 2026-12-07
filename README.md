@@ -139,9 +139,7 @@ print(ask(image, question, ["A", "B", "C", "D"]))
 
 ## Benchmark evaluation
 
-The evaluation entry points below operate on user-supplied inputs. Full benchmark
-images, evaluation manifests, question banks, retrieval relevance labels and
-retrieval scoring scripts are not included in this repository. Model weights and
+The evaluation entry points below operate on user-supplied inputs. Model weights and
 base models must be obtained as described above. Dataset access is subject to
 the original providers' terms.
 
