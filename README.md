@@ -297,4 +297,20 @@ Dataset access and reuse are subject to provider terms. Obtain third-party image
 - **D24** Urine Microscopic Image Dataset (UMID). <https://github.com/dipamgoswami/UMID-Urine-Microscopic-Image-Dataset>.
 - **D25** Camporeale, M. G. et al. A nasal cytology dataset for object detection and deep learning. *Biomedical Signal Processing and Control* **114**, 109263 (2026). [doi:10.1016/j.bspc.2025.109263](https://doi.org/10.1016/j.bspc.2025.109263).
 
-[Sample images, questions and data sources](examples/README.md) · [DINOv3 License](LICENSE.md) · [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE). Built with Qwen.
+[Sample images, questions and data sources](examples/README.md)
+
+## Acknowledgements
+
+We thank the [DINOv3 team at Meta](https://github.com/facebookresearch/dinov3) for their code and pretrained models. CELIA's visual encoder was initialised from DINOv3, and this repository includes DINOv3 inference components.
+
+We also thank the creators of [PubMedBERT/BiomedBERT](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext) and [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct), used for vision–language alignment and structured VQA, respectively. [Cellpose-SAM](https://github.com/MouseLand/cellpose) was used to generate cell-probability maps for visual pretraining. We thank the contributors of the datasets listed above for making their resources available.
+
+## Citing DINOv3
+
+For DINOv3, please cite Siméoni et al., [DINOv3](https://arxiv.org/abs/2508.10104) (2025). The official repository provides the [BibTeX citation](https://github.com/facebookresearch/dinov3#citing-dinov3).
+
+## Licenses
+
+The bundled DINOv3 components are subject to the [DINOv3 License](LICENSE.md). Qwen2.5-3B-Instruct is subject to the [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE). Other models and datasets are subject to their respective licenses and access terms.
+
+Built with Qwen.
