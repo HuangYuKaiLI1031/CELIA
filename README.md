@@ -137,4 +137,68 @@ question = "Which label best fits the cell?\nA. Artefact\nB. Myeloblast\nC. Blas
 print(ask(image, question, ["A", "B", "C", "D"]))
 ```
 
+## External visual-transfer datasets
+
+The table below reproduces Supplementary Table 2. The benchmark includes 25 datasets covering 14 classification, 8 segmentation, 6 detection and 3 counting dataset–task evaluations. Classification was evaluated with linear probing and k-nearest neighbours (KNN).
+
+| Dataset | Abbreviation | Classification | Segmentation | Detection | Counting | Source |
+| --- | --- | :---: | :---: | :---: | :---: | --- |
+| APCData | APC | Yes | — | — | — | [D1](https://doi.org/10.17632/ytd568rh3p.1) |
+| Acute Promyelocytic Leukemia | APL | Yes | — | — | — | [D2](https://springernature.figshare.com/articles/dataset/14294675) |
+| Brown Multicellular ThinPrep | BMT | Yes | — | — | — | [D3](https://doi.org/10.7303/syn55259257) |
+| Images of Cervical Cells with AgNOR Stain Technique | CCAgT | Yes | Yes | — | — | [D4](https://doi.org/10.17632/wg4bpm33hj.2) |
+| Cervical Cancer Cell Image Database | CCCID | Yes | — | — | — | [D5](https://doi.org/10.5281/zenodo.18904734) |
+| CDetector | CDet | Yes | — | Yes | — | [D6](https://doi.org/10.1016/j.neucom.2021.01.006) |
+| Cervix93 | C93 | Yes | — | — | — | [D7](https://arxiv.org/abs/1811.09651) |
+| Peripheral Blood Cells | PBC | Yes | — | — | — | [D8](https://doi.org/10.17632/snkd93bnjr.1) |
+| SiPaKMeD | SIP | Yes | — | — | — | [D9](https://ieeexplore.ieee.org/document/8451588/) |
+| Thyroid Cytology 224px | T224 | Yes | — | — | — | [D10](https://www.kaggle.com/datasets/maximsolopov/thyroid-cytology-224px) |
+| Ascites 2020 | Ascites | Yes | — | — | — | [D11](https://doi.org/10.1007/s10120-020-01093-1) |
+| Breast cytology | BC | Yes | — | — | — | [D12](https://doi.org/10.5281/zenodo.7890874) |
+| CRIC Cervix 2021 | CRIC | Yes | — | — | — | [D13](https://doi.org/10.1038/s41597-021-00933-8) |
+| CytoAL | CytoAL | Yes | — | — | — | [D14](https://huggingface.co/datasets/cupofmocha/cytoal-thyroid-cytology-labeled) |
+| Annotated PAp smear images for Cell Segmentation 2023 | APACS23 | — | Yes | — | — | [D15](https://doi.org/10.1038/s41597-024-03566-9) |
+| Cervical Cell Edge Detection Dataset | CCEDD | — | Yes | — | Yes | [D16](https://github.com/nachifur/LLPC) |
+| Cell Instance Segmentation Dataset | CISD | — | Yes | — | — | [D17](https://doi.org/10.5281/zenodo.5938893) |
+| ClusterSeg | CSeg | — | Yes | — | — | [D18](https://doi.org/10.1016/j.media.2023.102758) |
+| Mendeley-BTTFA | BTTFA | — | Yes | — | — | [D19](https://doi.org/10.17632/jks43dkjj7.1) |
+| SegPC-2021: Segmentation of Multiple Myeloma Plasma Cells in Microscopic Images | SegPC | — | Yes | — | — | [D20](https://doi.org/10.1016/j.media.2022.102677) |
+| Oral cytology | OC | — | Yes | Yes | — | [D21](https://github.com/abhijeetptl5/oral_cyto_dataset) |
+| HMCHH-TCT-CellDet | HMCHH | — | — | Yes | — | [D22](https://doi.org/10.1038/s41597-025-04374-5) |
+| TXL-PBC peripheral blood cell dataset | TXL-PBC | — | — | Yes | Yes | [D23](https://figshare.com/articles/code/TXL-PBC_Dataset/27073186) |
+| Urine Microscopic Image Dataset | UMID | — | — | Yes | Yes | [D24](https://github.com/dipamgoswami/UMID-Urine-Microscopic-Image-Dataset) |
+| Nasal Mucosa Cell Dataset | NMCD | — | — | Yes | — | [D25](https://doi.org/10.1016/j.bspc.2025.109263) |
+
+Yes indicates an evaluated task. A dash indicates a task not evaluated. Oral cytology combines the source aliases used for segmentation and detection. SegPC refers to SegPC-2021, also called TCIA-SegPC. HMCHH refers to HMCHH-TCT-CellDet, called HMCHH-TCT in the detection results.
+
+Dataset access and reuse are subject to provider terms. Obtain third-party images and annotations from the linked sources.
+
+### Dataset sources
+
+- **D1** APCData dataset. [doi:10.17632/ytd568rh3p.1](https://doi.org/10.17632/ytd568rh3p.1).
+- **D2** Acute Promyelocytic Leukemia (APL) dataset. <https://springernature.figshare.com/articles/dataset/14294675>.
+- **D3** Brown Multicellular ThinPrep (BMT) dataset. [doi:10.7303/syn55259257](https://doi.org/10.7303/syn55259257).
+- **D4** Images of Cervical Cells with AgNOR Stain Technique (CCAgT) dataset. [doi:10.17632/wg4bpm33hj.2](https://doi.org/10.17632/wg4bpm33hj.2).
+- **D5** Cervical Cancer Cell Image Database (CCCID). [doi:10.5281/zenodo.18904734](https://doi.org/10.5281/zenodo.18904734).
+- **D6** Liang, Y. et al. Comparison detector for cervical cell/clumps detection in the limited data scenario. *Neurocomputing* **437**, 195–205 (2021). [doi:10.1016/j.neucom.2021.01.006](https://doi.org/10.1016/j.neucom.2021.01.006).
+- **D7** Phoulady, H. A. & Mouton, P. R. A New Cervical Cytology Dataset for Nucleus Detection and Image Classification (Cervix93) and Methods for Cervical Nucleus Detection. *arXiv* arXiv:1811.09651 (2018). <https://arxiv.org/abs/1811.09651>.
+- **D8** Peripheral Blood Cells (PBC) dataset. [doi:10.17632/snkd93bnjr.1](https://doi.org/10.17632/snkd93bnjr.1).
+- **D9** Plissiti, M. E. et al. Sipakmed: A New Dataset for Feature and Image Based Classification of Normal and Pathological Cervical Cells in Pap Smear Images. In *2018 25th IEEE International Conference on Image Processing (ICIP)*, 3144–3148 (IEEE, 2018). [doi:10.1109/ICIP.2018.8451588](https://doi.org/10.1109/ICIP.2018.8451588).
+- **D10** Thyroid Cytology 224px (Thyroid-224) dataset. <https://www.kaggle.com/datasets/maximsolopov/thyroid-cytology-224px>.
+- **D11** Su, F. et al. Development and validation of a deep learning system for ascites cytopathology interpretation. *Gastric Cancer* **23**, 1041–1050 (2020). [doi:10.1007/s10120-020-01093-1](https://doi.org/10.1007/s10120-020-01093-1).
+- **D12** Breast cytology (BC) dataset. [doi:10.5281/zenodo.7890874](https://doi.org/10.5281/zenodo.7890874).
+- **D13** Rezende, M. T. et al. Cric searchable image database as a public platform for conventional pap smear cytology data. *Scientific Data* **8**, 151 (2021). [doi:10.1038/s41597-021-00933-8](https://doi.org/10.1038/s41597-021-00933-8).
+- **D14** CytoAL thyroid cytology dataset. <https://huggingface.co/datasets/cupofmocha/cytoal-thyroid-cytology-labeled>.
+- **D15** Harangi, B. et al. Pixel-wise segmentation of cells in digitized Pap smear images. *Scientific Data* **11**, 733 (2024). [doi:10.1038/s41597-024-03566-9](https://doi.org/10.1038/s41597-024-03566-9).
+- **D16** Cervical Cell Edge Detection Dataset (CCEDD). <https://github.com/nachifur/LLPC>.
+- **D17** Cell Instance Segmentation Dataset (CISD). [doi:10.5281/zenodo.5938893](https://doi.org/10.5281/zenodo.5938893).
+- **D18** Ke, J. et al. ClusterSeg: A crowd cluster pinpointed nucleus segmentation framework with cross-modality datasets. *Medical Image Analysis* **85**, 102758 (2023). [doi:10.1016/j.media.2023.102758](https://doi.org/10.1016/j.media.2023.102758).
+- **D19** Binary Tree-like Network with Two-path Fusion Attention Feature for Cervical Cell Nucleus Segmentation (Mendeley-BTTFA) dataset. [doi:10.17632/jks43dkjj7.1](https://doi.org/10.17632/jks43dkjj7.1).
+- **D20** Gupta, A. et al. SegPC-2021: A challenge & dataset on segmentation of Multiple Myeloma plasma cells from microscopic images. *Medical Image Analysis* **83**, 102677 (2023). [doi:10.1016/j.media.2022.102677](https://doi.org/10.1016/j.media.2022.102677).
+- **D21** Oral cytology (OC) dataset. <https://github.com/abhijeetptl5/oral_cyto_dataset>.
+- **D22** Zhang, X. et al. A large annotated cervical cytology images dataset for AI models to aid cervical cancer screening. *Scientific Data* **12**, 23 (2025). [doi:10.1038/s41597-025-04374-5](https://doi.org/10.1038/s41597-025-04374-5).
+- **D23** TXL-PBC peripheral blood cell dataset. <https://figshare.com/articles/code/TXL-PBC_Dataset/27073186>.
+- **D24** Urine Microscopic Image Dataset (UMID). <https://github.com/dipamgoswami/UMID-Urine-Microscopic-Image-Dataset>.
+- **D25** Camporeale, M. G. et al. A nasal cytology dataset for object detection and deep learning. *Biomedical Signal Processing and Control* **114**, 109263 (2026). [doi:10.1016/j.bspc.2025.109263](https://doi.org/10.1016/j.bspc.2025.109263).
+
 [Sample images, questions and data sources](examples/README.md) · [DINOv3 License](LICENSE.md) · [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE). Built with Qwen.
