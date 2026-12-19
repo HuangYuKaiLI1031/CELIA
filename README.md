@@ -33,7 +33,7 @@ python -m pip install -r requirements.txt
 
 ### Model weights
 
-Download `CELIA-weights.zip` using the Zenodo link in the paper's Code availability section. Create a `weights/` directory in the repository root and extract the three `.pth` files into it. For multimodal inference, download the third-party base model for your task, including its configuration, tokenizer and weights, from the linked revision.
+Download `CELIA-weights.zip` from [Zenodo](https://doi.org/10.5281/zenodo.24182807). Create a `weights/` directory in the repository root and extract the three `.pth` files into it. For multimodal inference, download the third-party base model for your task, including its configuration, tokenizer and weights, from the linked revision.
 
 | Task | CELIA checkpoints | Base model to download |
 | --- | --- | --- |
@@ -193,7 +193,27 @@ The repository also provides `evaluation/visual/segmentation.py`,
 `evaluation/visual/detection.py` and `evaluation/visual/counting.py`. These
 evaluations require their corresponding source images and annotations.
 
-### Zero-shot classification
+### Zero-shot recognition
+
+In the paper, zero-shot recognition covered 94,632 images from 13 datasets and
+64 concepts (37 seen and 27 unseen in image–text alignment training). For each
+image, its source-assigned concept (XXX) defines two prompts:
+
+- `This is a cytology image classified as XXX.`
+- `This is not a cytology image classified as XXX.`
+
+Use the cosine-similarity calculation in the [image–text matching example](#match-an-image-to-text)
+with `build_alignment_zero_shot_preprocess()`. The query is correctly accepted
+if the affirmative prompt has strictly greater similarity than the negative
+prompt. Equal scores are counted as incorrect. For each concept, F1 is calculated
+as `2 TP / (2 TP + FN)`, where TP and FN are the accepted and rejected positive
+queries, respectively. Macro-F1 gives equal weight to concepts overall and
+within the seen and unseen groups.
+
+#### Candidate-concept ranking
+
+The repository also provides a utility for ranking text-derived concept
+prototypes against images.
 
 Supply an image manifest with `concept_id`, `dataset_name` and either
 `image_path` or `resolved_image_path`. The independent concept table must
@@ -210,9 +230,7 @@ python evaluation/multimodal/run_zero_shot.py \
 For dataset-restricted classification, the candidate set for a dataset contains
 the concepts represented in that dataset's reference labels. Predictions are
 pooled across datasets before concept-level F1 scores are averaged. Global
-ranking uses the complete supplied concept bank. The paper evaluated 94,632
-images across 13 datasets using 64 concepts, including 37 seen and 27 unseen
-concepts.
+ranking uses the complete supplied concept bank.
 
 ### Cross-modal retrieval
 
@@ -256,7 +274,7 @@ The table below reproduces Supplementary Table 2. The benchmark includes 25 data
 | Dataset | Abbreviation | Classification | Segmentation | Detection | Counting | Source |
 | --- | --- | :---: | :---: | :---: | :---: | --- |
 | APCData | APC | Yes | — | — | — | [D1](https://doi.org/10.17632/ytd568rh3p.1) |
-| Acute Promyelocytic Leukemia | APL | Yes | — | — | — | [D2](https://springernature.figshare.com/articles/dataset/14294675) |
+| Acute Promyelocytic Leukemia | APL | Yes | — | — | — | [D2](https://doi.org/10.6084/m9.figshare.14294675) |
 | Brown Multicellular ThinPrep | BMT | Yes | — | — | — | [D3](https://doi.org/10.7303/syn55259257) |
 | Images of Cervical Cells with AgNOR Stain Technique | CCAgT | Yes | Yes | — | — | [D4](https://doi.org/10.17632/wg4bpm33hj.2) |
 | Cervical Cancer Cell Image Database | CCCID | Yes | — | — | — | [D5](https://doi.org/10.5281/zenodo.18904734) |
@@ -270,15 +288,15 @@ The table below reproduces Supplementary Table 2. The benchmark includes 25 data
 | CRIC Cervix 2021 | CRIC | Yes | — | — | — | [D13](https://doi.org/10.1038/s41597-021-00933-8) |
 | CytoAL | CytoAL | Yes | — | — | — | [D14](https://huggingface.co/datasets/cupofmocha/cytoal-thyroid-cytology-labeled) |
 | Annotated PAp smear images for Cell Segmentation 2023 | APACS23 | — | Yes | — | — | [D15](https://doi.org/10.1038/s41597-024-03566-9) |
-| Cervical Cell Edge Detection Dataset | CCEDD | — | Yes | — | Yes | [D16](https://github.com/nachifur/LLPC) |
+| Cervical Cell Edge Detection Dataset | CCEDD | — | Yes | — | Yes | [D16](https://doi.org/10.3389/fninf.2022.895290) |
 | Cell Instance Segmentation Dataset | CISD | — | Yes | — | — | [D17](https://doi.org/10.5281/zenodo.5938893) |
 | ClusterSeg | CSeg | — | Yes | — | — | [D18](https://doi.org/10.1016/j.media.2023.102758) |
 | Mendeley-BTTFA | BTTFA | — | Yes | — | — | [D19](https://doi.org/10.17632/jks43dkjj7.1) |
 | SegPC-2021: Segmentation of Multiple Myeloma Plasma Cells in Microscopic Images | SegPC | — | Yes | — | — | [D20](https://doi.org/10.1016/j.media.2022.102677) |
-| Oral cytology | OC | — | Yes | Yes | — | [D21](https://github.com/abhijeetptl5/oral_cyto_dataset) |
+| Oral cytology | OC | — | Yes | Yes | — | [D21](https://doi.org/10.5281/zenodo.20686174) |
 | HMCHH-TCT-CellDet | HMCHH | — | — | Yes | — | [D22](https://doi.org/10.1038/s41597-025-04374-5) |
-| TXL-PBC peripheral blood cell dataset | TXL-PBC | — | — | Yes | Yes | [D23](https://figshare.com/articles/code/TXL-PBC_Dataset/27073186) |
-| Urine Microscopic Image Dataset | UMID | — | — | Yes | Yes | [D24](https://github.com/dipamgoswami/UMID-Urine-Microscopic-Image-Dataset) |
+| TXL-PBC peripheral blood cell dataset | TXL-PBC | — | — | Yes | Yes | [D23](https://doi.org/10.6084/m9.figshare.27073186) |
+| Urine Microscopic Image Dataset | UMID | — | — | Yes | Yes | [D24](https://arxiv.org/abs/2111.10374) |
 | Nasal Mucosa Cell Dataset | NMCD | — | — | Yes | — | [D25](https://doi.org/10.1016/j.bspc.2025.109263) |
 
 Yes indicates an evaluated task. A dash indicates a task not evaluated. Oral cytology combines the source aliases used for segmentation and detection. SegPC refers to SegPC-2021, also called TCIA-SegPC. HMCHH refers to HMCHH-TCT-CellDet, called HMCHH-TCT in the detection results.
@@ -290,7 +308,7 @@ The vision–language evaluations also used [Singpath-CytoText](https://huggingf
 ### Dataset sources
 
 - **D1** APCData dataset. [doi:10.17632/ytd568rh3p.1](https://doi.org/10.17632/ytd568rh3p.1).
-- **D2** Acute Promyelocytic Leukemia (APL) dataset. <https://springernature.figshare.com/articles/dataset/14294675>.
+- **D2** Sidhom, J.-W. et al. Data record for the article: Deep learning for diagnosis of acute promyelocytic leukemia via recognition of genomically imprinted morphologic features. Figshare (2021). [doi:10.6084/m9.figshare.14294675](https://doi.org/10.6084/m9.figshare.14294675).
 - **D3** Brown Multicellular ThinPrep (BMT) dataset. [doi:10.7303/syn55259257](https://doi.org/10.7303/syn55259257).
 - **D4** Images of Cervical Cells with AgNOR Stain Technique (CCAgT) dataset. [doi:10.17632/wg4bpm33hj.2](https://doi.org/10.17632/wg4bpm33hj.2).
 - **D5** Cervical Cancer Cell Image Database (CCCID). [doi:10.5281/zenodo.18904734](https://doi.org/10.5281/zenodo.18904734).
@@ -304,15 +322,15 @@ The vision–language evaluations also used [Singpath-CytoText](https://huggingf
 - **D13** Rezende, M. T. et al. Cric searchable image database as a public platform for conventional pap smear cytology data. *Scientific Data* **8**, 151 (2021). [doi:10.1038/s41597-021-00933-8](https://doi.org/10.1038/s41597-021-00933-8).
 - **D14** CytoAL thyroid cytology dataset. <https://huggingface.co/datasets/cupofmocha/cytoal-thyroid-cytology-labeled>.
 - **D15** Harangi, B. et al. Pixel-wise segmentation of cells in digitized Pap smear images. *Scientific Data* **11**, 733 (2024). [doi:10.1038/s41597-024-03566-9](https://doi.org/10.1038/s41597-024-03566-9).
-- **D16** Cervical Cell Edge Detection Dataset (CCEDD). <https://github.com/nachifur/LLPC>.
+- **D16** Liu, J. et al. Local label point correction for edge detection of overlapping cervical cells. *Frontiers in Neuroinformatics* **16**, 895290 (2022). [doi:10.3389/fninf.2022.895290](https://doi.org/10.3389/fninf.2022.895290). [Dataset repository](https://github.com/nachifur/LLPC).
 - **D17** Cell Instance Segmentation Dataset (CISD). [doi:10.5281/zenodo.5938893](https://doi.org/10.5281/zenodo.5938893).
 - **D18** Ke, J. et al. ClusterSeg: A crowd cluster pinpointed nucleus segmentation framework with cross-modality datasets. *Medical Image Analysis* **85**, 102758 (2023). [doi:10.1016/j.media.2023.102758](https://doi.org/10.1016/j.media.2023.102758).
 - **D19** Binary Tree-like Network with Two-path Fusion Attention Feature for Cervical Cell Nucleus Segmentation (Mendeley-BTTFA) dataset. [doi:10.17632/jks43dkjj7.1](https://doi.org/10.17632/jks43dkjj7.1).
 - **D20** Gupta, A. et al. SegPC-2021: A challenge & dataset on segmentation of Multiple Myeloma plasma cells from microscopic images. *Medical Image Analysis* **83**, 102677 (2023). [doi:10.1016/j.media.2022.102677](https://doi.org/10.1016/j.media.2022.102677).
-- **D21** Oral cytology (OC) dataset. <https://github.com/abhijeetptl5/oral_cyto_dataset>.
+- **D21** Patil, A. & Jain, G. A multi-center annotated oral cytology dataset for AI-assisted early detection of oral squamous cell carcinoma. Zenodo (2026). [doi:10.5281/zenodo.20686174](https://doi.org/10.5281/zenodo.20686174). [Dataset repository](https://github.com/abhijeetptl5/oral_cyto_dataset).
 - **D22** Zhang, X. et al. A large annotated cervical cytology images dataset for AI models to aid cervical cancer screening. *Scientific Data* **12**, 23 (2025). [doi:10.1038/s41597-025-04374-5](https://doi.org/10.1038/s41597-025-04374-5).
-- **D23** TXL-PBC peripheral blood cell dataset. <https://figshare.com/articles/code/TXL-PBC_Dataset/27073186>.
-- **D24** Urine Microscopic Image Dataset (UMID). <https://github.com/dipamgoswami/UMID-Urine-Microscopic-Image-Dataset>.
+- **D23** Gan, L., Li, X. & Wang, X. TXL-PBC_Dataset. Figshare (2025). [doi:10.6084/m9.figshare.27073186](https://doi.org/10.6084/m9.figshare.27073186).
+- **D24** Goswami, D. et al. Urine Microscopic Image Dataset. Preprint at [arXiv:2111.10374](https://arxiv.org/abs/2111.10374) (2021). [Dataset repository](https://github.com/dipamgoswami/UMID-Urine-Microscopic-Image-Dataset).
 - **D25** Camporeale, M. G. et al. A nasal cytology dataset for object detection and deep learning. *Biomedical Signal Processing and Control* **114**, 109263 (2026). [doi:10.1016/j.bspc.2025.109263](https://doi.org/10.1016/j.bspc.2025.109263).
 
 [Sample images, questions and data sources](examples/README.md)
